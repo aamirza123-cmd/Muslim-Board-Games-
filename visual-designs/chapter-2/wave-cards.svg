@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#0C2D48"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0C2D48"/>
+    </linearGradient>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A843"/>
+      <stop offset="50%" stop-color="#F0D68A"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Title -->
+  <text x="450" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#0C2D48" font-weight="bold">THE PLUNGE — 7 Wave Cards</text>
+  <text x="450" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#0C2D48" opacity="0.7">Chapter 2, Puzzle C — Arrange in correct chronological order. Wave tops form continuous pattern.</text>
+
+  <!-- === 7 WAVE-SHAPED CARDS === -->
+  <!-- Each card is wave-shaped at top, with verse from Surah As-Saffat on back -->
+
+  <!-- Wave Card 1: "Yunus boarded the laden ship" (37:140) -->
+  <g transform="translate(18, 65)">
+    <!-- Wave-shaped card -->
+    <path d="M0,40 Q15,15 30,30 Q45,45 60,25 Q75,5 90,25 Q105,45 115,30 L115,280 Q100,290 90,275 Q75,285 60,270 Q45,285 30,275 Q15,285 0,280 Z" fill="url(#waveGrad1)"/>
+    <path d="M0,40 Q15,15 30,30 Q45,45 60,25 Q75,5 90,25 Q105,45 115,30" fill="none" stroke="#E8D5B7" stroke-width="1" opacity="0.4"/>
+    <!-- Foam at wave top -->
+    <path d="M60,25 Q65,20 70,22" fill="none" stroke="white" stroke-width="0.5" opacity="0.3"/>
+    <!-- Card number -->
+    <circle cx="57" cy="60" r="12" fill="none" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="57" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#D4A843" font-weight="bold">1</text>
+    <!-- Scene description -->
+    <text x="57" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">Yunus boards</text>
+    <text x="57" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">the laden ship</text>
+    <!-- Ship icon -->
+    <g transform="translate(40, 130)">
+      <path d="M0,15 Q5,5 17,3 Q30,5 35,15 Z" fill="#E8D5B7" opacity="0.2"/>
+      <line x1="17" y1="3" x2="17" y2="-10" stroke="#E8D5B7" stroke-width="0.5" opacity="0.3"/>
+      <path d="M17,-10 L28,-5 L17,0" fill="#E8D5B7" opacity="0.15"/>
+    </g>
+    <!-- Verse on card -->
+    <text x="57" y="200" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">إِذْ أَبَقَ إِلَى</text>
+    <text x="57" y="215" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">الْفُلْكِ الْمَشْحُونِ</text>
+    <text x="57" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#E8D5B7" opacity="0.6">37:140</text>
+    <!-- Pattern connector marks on edges -->
+    <circle cx="115" cy="50" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="115" cy="70" r="2" fill="#D4A843" opacity="0.4"/>
+  </g>
+
+  <!-- Wave Card 2: "He drew lots" (37:141) -->
+  <g transform="translate(143, 65)">
+    <path d="M0,30 Q15,45 30,25 Q45,5 60,25 Q75,45 90,30 Q105,10 115,25 L115,280 Q100,290 90,275 Q75,285 60,270 Q45,285 30,275 Q15,285 0,280 Z" fill="url(#waveGrad2)"/>
+    <path d="M0,30 Q15,45 30,25 Q45,5 60,25 Q75,45 90,30 Q105,10 115,25" fill="none" stroke="#E8D5B7" stroke-width="1" opacity="0.4"/>
+    <circle cx="57" cy="60" r="12" fill="none" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="57" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#D4A843" font-weight="bold">2</text>
+    <text x="57" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">He drew lots</text>
+    <text x="57" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">and was defeated</text>
+    <!-- Lots/dice icon -->
+    <g transform="translate(42, 125)">
+      <rect x="0" y="0" width="12" height="12" rx="2" fill="#E8D5B7" opacity="0.2"/>
+      <rect x="15" y="3" width="12" height="12" rx="2" fill="#E8D5B7" opacity="0.15"/>
+    </g>
+    <text x="57" y="200" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">فَسَاهَمَ</text>
+    <text x="57" y="215" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">فَكَانَ مِنَ الْمُدْحَضِينَ</text>
+    <text x="57" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#E8D5B7" opacity="0.6">37:141</text>
+    <circle cx="0" cy="50" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="0" cy="70" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="115" cy="50" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="115" cy="70" r="2" fill="#D4A843" opacity="0.4"/>
+  </g>
+
+  <!-- Wave Card 3: "The whale swallowed him" (37:142) -->
+  <g transform="translate(268, 65)">
+    <path d="M0,25 Q15,10 30,30 Q45,50 60,30 Q75,10 90,25 Q105,40 115,30 L115,280 Q100,290 90,275 Q75,285 60,270 Q45,285 30,275 Q15,285 0,280 Z" fill="url(#waveGrad1)"/>
+    <path d="M0,25 Q15,10 30,30 Q45,50 60,30 Q75,10 90,25 Q105,40 115,30" fill="none" stroke="#E8D5B7" stroke-width="1" opacity="0.4"/>
+    <circle cx="57" cy="60" r="12" fill="none" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="57" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#D4A843" font-weight="bold">3</text>
+    <text x="57" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">The whale</text>
+    <text x="57" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">swallowed him</text>
+    <!-- Whale icon -->
+    <g transform="translate(30, 125)">
+      <path d="M0,10 Q10,0 25,2 Q40,4 50,12 Q52,15 50,18 Q40,22 25,20 Q10,18 0,10 Z" fill="#E8D5B7" opacity="0.2"/>
+      <circle cx="42" cy="8" r="1.5" fill="#D4A843" opacity="0.4"/>
+    </g>
+    <text x="57" y="200" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">فَالْتَقَمَهُ الْحُوتُ</text>
+    <text x="57" y="215" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">وَهُوَ مُلِيمٌ</text>
+    <text x="57" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#E8D5B7" opacity="0.6">37:142</text>
+    <circle cx="0" cy="50" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="0" cy="70" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="115" cy="50" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="115" cy="70" r="2" fill="#D4A843" opacity="0.4"/>
+  </g>
+
+  <!-- Wave Card 4: "Had he not glorified Allah" (37:143) -->
+  <g transform="translate(393, 65)">
+    <path d="M0,30 Q15,50 30,35 Q45,15 60,30 Q75,50 90,35 Q105,15 115,25 L115,280 Q100,290 90,275 Q75,285 60,270 Q45,285 30,275 Q15,285 0,280 Z" fill="url(#waveGrad2)"/>
+    <path d="M0,30 Q15,50 30,35 Q45,15 60,30 Q75,50 90,35 Q105,15 115,25" fill="none" stroke="#E8D5B7" stroke-width="1" opacity="0.4"/>
+    <circle cx="57" cy="65" r="12" fill="none" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="57" y="69" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#D4A843" font-weight="bold">4</text>
+    <text x="57" y="95" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">Had he not</text>
+    <text x="57" y="107" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">glorified Allah</text>
+    <!-- Prayer hands icon -->
+    <g transform="translate(47, 125)">
+      <path d="M5,20 Q0,10 5,0 Q10,10 15,0 Q20,10 15,20" fill="none" stroke="#E8D5B7" stroke-width="0.5" opacity="0.3"/>
+    </g>
+    <text x="57" y="200" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">فَلَوْلَا أَنَّهُ كَانَ</text>
+    <text x="57" y="215" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">مِنَ الْمُسَبِّحِينَ</text>
+    <text x="57" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#E8D5B7" opacity="0.6">37:143</text>
+    <circle cx="0" cy="55" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="0" cy="75" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="115" cy="55" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="115" cy="75" r="2" fill="#D4A843" opacity="0.4"/>
+  </g>
+
+  <!-- Wave Card 5: "He would have remained until Day of Resurrection" (37:144) -->
+  <g transform="translate(518, 65)">
+    <path d="M0,25 Q15,5 30,20 Q45,40 60,20 Q75,0 90,20 Q105,40 115,30 L115,280 Q100,290 90,275 Q75,285 60,270 Q45,285 30,275 Q15,285 0,280 Z" fill="url(#waveGrad1)"/>
+    <path d="M0,25 Q15,5 30,20 Q45,40 60,20 Q75,0 90,20 Q105,40 115,30" fill="none" stroke="#E8D5B7" stroke-width="1" opacity="0.4"/>
+    <circle cx="57" cy="55" r="12" fill="none" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="57" y="59" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#D4A843" font-weight="bold">5</text>
+    <text x="57" y="85" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">He would have</text>
+    <text x="57" y="97" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">stayed till</text>
+    <text x="57" y="109" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">Resurrection</text>
+    <text x="57" y="200" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">لَلَبِثَ فِي بَطْنِهِ</text>
+    <text x="57" y="215" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">إِلَىٰ يَوْمِ يُبْعَثُونَ</text>
+    <text x="57" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#E8D5B7" opacity="0.6">37:144</text>
+    <circle cx="0" cy="50" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="0" cy="70" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="115" cy="50" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="115" cy="70" r="2" fill="#D4A843" opacity="0.4"/>
+  </g>
+
+  <!-- Wave Card 6: "We cast him on open shore, ill" (37:145) -->
+  <g transform="translate(643, 65)">
+    <path d="M0,30 Q15,15 30,30 Q45,45 60,25 Q75,10 90,30 Q105,45 115,35 L115,280 Q100,290 90,275 Q75,285 60,270 Q45,285 30,275 Q15,285 0,280 Z" fill="url(#waveGrad2)"/>
+    <path d="M0,30 Q15,15 30,30 Q45,45 60,25 Q75,10 90,30 Q105,45 115,35" fill="none" stroke="#E8D5B7" stroke-width="1" opacity="0.4"/>
+    <circle cx="57" cy="60" r="12" fill="none" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="57" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#D4A843" font-weight="bold">6</text>
+    <text x="57" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">Cast upon</text>
+    <text x="57" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">the bare shore</text>
+    <!-- Shore/land icon -->
+    <g transform="translate(30, 120)">
+      <path d="M0,15 Q15,10 30,15 Q45,20 55,15" fill="none" stroke="#E8D5B7" stroke-width="0.5" opacity="0.3"/>
+      <path d="M10,12 Q12,5 15,12" fill="#1A7A6D" opacity="0.2"/>
+    </g>
+    <text x="57" y="200" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">فَنَبَذْنَاهُ</text>
+    <text x="57" y="215" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">بِالْعَرَاءِ وَهُوَ سَقِيمٌ</text>
+    <text x="57" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#E8D5B7" opacity="0.6">37:145</text>
+    <circle cx="0" cy="55" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="0" cy="75" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="115" cy="55" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="115" cy="75" r="2" fill="#D4A843" opacity="0.4"/>
+  </g>
+
+  <!-- Wave Card 7: "We grew over him a gourd plant" (37:146) -->
+  <g transform="translate(768, 65)">
+    <path d="M0,35 Q15,20 30,35 Q45,50 60,30 Q75,15 90,30 Q105,48 115,35 L115,280 Q100,290 90,275 Q75,285 60,270 Q45,285 30,275 Q15,285 0,280 Z" fill="url(#waveGrad1)"/>
+    <path d="M0,35 Q15,20 30,35 Q45,50 60,30 Q75,15 90,30 Q105,48 115,35" fill="none" stroke="#E8D5B7" stroke-width="1" opacity="0.4"/>
+    <circle cx="57" cy="65" r="12" fill="none" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="57" y="69" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#D4A843" font-weight="bold">7</text>
+    <text x="57" y="95" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">A gourd tree</text>
+    <text x="57" y="107" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7">grew over him</text>
+    <!-- Plant/vine icon -->
+    <g transform="translate(42, 120)">
+      <path d="M15,20 Q15,10 8,5 Q15,8 22,5 Q15,10 15,20" fill="#1A7A6D" opacity="0.3"/>
+    </g>
+    <text x="57" y="200" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">وَأَنبَتْنَا عَلَيْهِ</text>
+    <text x="57" y="215" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="9" fill="#D4A843" opacity="0.8">شَجَرَةً مِّن يَقْطِينٍ</text>
+    <text x="57" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#E8D5B7" opacity="0.6">37:146</text>
+    <circle cx="0" cy="55" r="2" fill="#D4A843" opacity="0.4"/>
+    <circle cx="0" cy="75" r="2" fill="#D4A843" opacity="0.4"/>
+  </g>
+
+  <!-- Note at bottom -->
+  <text x="450" y="380" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#0C2D48" opacity="0.5">When placed in order (1-7), the wave tops form one continuous wave pattern. Verses from Surah As-Saffat (37:140-146).</text>
+  <text x="450" y="393" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.4">Die-cut wave shape at top • 300gsm C2S • Matte lamination • Chapter 2 Code: 8-3-1</text>
+</svg>

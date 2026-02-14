@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 356" width="252" height="356">
+  <defs>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A843"/>
+      <stop offset="50%" stop-color="#F0D68A"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+    <linearGradient id="hintBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8D5B7"/>
+      <stop offset="100%" stop-color="#DCC8A5"/>
+    </linearGradient>
+    <radialGradient id="sealGrad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#F0D68A"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Card base (sealed - parchment color) -->
+  <rect width="252" height="356" rx="12" fill="url(#hintBg)"/>
+
+  <!-- Inner border -->
+  <rect x="8" y="8" width="236" height="340" rx="8" fill="none" stroke="url(#goldFoil)" stroke-width="1"/>
+
+  <!-- Islamic geometric pattern background -->
+  <g opacity="0.06">
+    <path d="M126,30 L156,60 L126,90 L96,60 Z" fill="none" stroke="#0C2D48" stroke-width="1"/>
+    <path d="M126,90 L156,120 L126,150 L96,120 Z" fill="none" stroke="#0C2D48" stroke-width="1"/>
+    <path d="M126,150 L156,180 L126,210 L96,180 Z" fill="none" stroke="#0C2D48" stroke-width="1"/>
+    <path d="M126,210 L156,240 L126,270 L96,240 Z" fill="none" stroke="#0C2D48" stroke-width="1"/>
+    <path d="M66,60 L96,90 L66,120 L36,90 Z" fill="none" stroke="#0C2D48" stroke-width="1"/>
+    <path d="M186,60 L216,90 L186,120 L156,90 Z" fill="none" stroke="#0C2D48" stroke-width="1"/>
+    <path d="M66,120 L96,150 L66,180 L36,150 Z" fill="none" stroke="#0C2D48" stroke-width="1"/>
+    <path d="M186,120 L216,150 L186,180 L156,150 Z" fill="none" stroke="#0C2D48" stroke-width="1"/>
+    <path d="M66,180 L96,210 L66,240 L36,210 Z" fill="none" stroke="#0C2D48" stroke-width="1"/>
+    <path d="M186,180 L216,210 L186,240 L156,210 Z" fill="none" stroke="#0C2D48" stroke-width="1"/>
+  </g>
+
+  <!-- "HINT" header -->
+  <text x="126" y="55" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#0C2D48" font-weight="bold" letter-spacing="5">HINT</text>
+
+  <!-- Chapter indicator -->
+  <text x="126" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#0C2D48" opacity="0.6">Chapter 1 — Puzzle A</text>
+
+  <!-- Hint level indicator -->
+  <g transform="translate(126, 120)">
+    <!-- Three crescents - filled ones show hint level -->
+    <!-- Hint 1: Gentle Nudge (1 crescent filled) -->
+    <g transform="translate(-40, 0)">
+      <circle cx="0" cy="0" r="12" fill="#D4A843" opacity="0.8"/>
+      <circle cx="4" cy="-3" r="9" fill="url(#hintBg)"/>
+      <text x="0" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#0C2D48" opacity="0.5">Nudge</text>
+    </g>
+    <!-- Hint 2: More Specific (shown as outline) -->
+    <g transform="translate(0, 0)">
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#D4A843" stroke-width="1" opacity="0.4"/>
+      <circle cx="4" cy="-3" r="9" fill="none" stroke="#D4A843" stroke-width="0.5" opacity="0.3"/>
+      <text x="0" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#0C2D48" opacity="0.4">Clue</text>
+    </g>
+    <!-- Hint 3: Full Answer (shown as outline) -->
+    <g transform="translate(40, 0)">
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#D4A843" stroke-width="1" opacity="0.4"/>
+      <circle cx="4" cy="-3" r="9" fill="none" stroke="#D4A843" stroke-width="0.5" opacity="0.3"/>
+      <text x="0" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#0C2D48" opacity="0.4">Answer</text>
+    </g>
+  </g>
+
+  <!-- Hint content area (covered by seal before opening) -->
+  <rect x="25" y="165" width="202" height="140" rx="5" fill="#0C2D48" opacity="0.05" stroke="#D4A843" stroke-width="0.5" stroke-dasharray="4,2" opacity="0.3"/>
+
+  <text x="126" y="195" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#0C2D48" opacity="0.7" font-style="italic">"Think about what the</text>
+  <text x="126" y="212" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#0C2D48" opacity="0.7" font-style="italic">crescent moon represents</text>
+  <text x="126" y="229" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#0C2D48" opacity="0.7" font-style="italic">in the night sky. Align it</text>
+  <text x="126" y="246" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#0C2D48" opacity="0.7" font-style="italic">with its companion..."</text>
+
+  <!-- Seal (wax seal style for the sealed envelope) -->
+  <g transform="translate(126, 178)">
+    <circle cx="0" cy="0" r="25" fill="url(#sealGrad)" opacity="0.15"/>
+    <!-- Crescent and star logo -->
+    <circle cx="-3" cy="-2" r="10" fill="#D4A843" opacity="0.08"/>
+    <circle cx="0" cy="-3" r="7" fill="url(#hintBg)" opacity="0.08"/>
+    <polygon points="8,-8 9,-5 12,-5 10,-3 11,0 8,-2 5,0 6,-3 4,-5 7,-5" fill="#D4A843" opacity="0.08"/>
+  </g>
+
+  <!-- Encouragement note -->
+  <text x="126" y="315" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.5">Using hints is encouraged!</text>
+  <text x="126" y="328" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.5">The goal is to learn and enjoy together.</text>
+
+  <!-- Card number -->
+  <text x="126" y="345" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#D4A843" opacity="0.4">H1-A • Hint 1 of 3</text>
+</svg>
