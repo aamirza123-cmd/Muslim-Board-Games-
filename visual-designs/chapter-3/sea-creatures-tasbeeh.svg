@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="deepOcean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C2D48"/>
+      <stop offset="100%" stop-color="#061525"/>
+    </linearGradient>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A843"/>
+      <stop offset="50%" stop-color="#F0D68A"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+    <radialGradient id="bioGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#1A7A6D" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#1A7A6D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Title -->
+  <text x="400" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#0C2D48" font-weight="bold">THE TASBEEH OF THE SEA — Sea Creature Pattern Cards</text>
+  <text x="400" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#0C2D48" opacity="0.7">Chapter 3, Puzzle B — Dot-dash patterns represent "SubhanAllah" syllables. Correct creatures form whale outline.</text>
+
+  <!-- === 8 SEA CREATURE CARDS === -->
+  <!-- Cards with bioluminescent creatures, each with a dot-dash tasbeeh pattern -->
+
+  <!-- Card 1: Jellyfish (CORRECT - says SubhanAllah correctly) -->
+  <g transform="translate(20, 65)">
+    <rect width="170" height="230" rx="5" fill="url(#deepOcean)" stroke="#1A7A6D" stroke-width="1"/>
+    <!-- Bioluminescent glow -->
+    <circle cx="85" cy="100" r="40" fill="url(#bioGlow)"/>
+
+    <!-- Jellyfish -->
+    <g transform="translate(85, 80)">
+      <ellipse rx="25" ry="15" fill="#1A7A6D" opacity="0.4"/>
+      <path d="M-20,10 Q-18,40 -25,60" fill="none" stroke="#1A7A6D" stroke-width="1" opacity="0.5"/>
+      <path d="M-10,12 Q-8,45 -12,65" fill="none" stroke="#1A7A6D" stroke-width="0.8" opacity="0.4"/>
+      <path d="M0,15 Q2,50 0,70" fill="none" stroke="#1A7A6D" stroke-width="1" opacity="0.5"/>
+      <path d="M10,12 Q12,45 15,65" fill="none" stroke="#1A7A6D" stroke-width="0.8" opacity="0.4"/>
+      <path d="M20,10 Q22,40 28,60" fill="none" stroke="#1A7A6D" stroke-width="1" opacity="0.5"/>
+    </g>
+
+    <text x="85" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#E8D5B7">Jellyfish</text>
+    <text x="85" y="183" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A7A6D">قنديل البحر</text>
+
+    <!-- Dot-dash pattern for "Sub" -->
+    <g transform="translate(30, 195)">
+      <circle cx="0" cy="0" r="3" fill="#D4A843"/>
+      <rect x="10" y="-2" width="12" height="4" rx="2" fill="#D4A843"/>
+      <circle cx="30" cy="0" r="3" fill="#D4A843"/>
+    </g>
+    <text x="85" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#D4A843" opacity="0.7">●▬● = "Sub"</text>
+
+    <!-- Correct marker (hidden in design) -->
+    <circle cx="155" cy="15" r="5" fill="#1A7A6D" opacity="0.3"/>
+    <text x="155" y="18" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#1A7A6D">✓</text>
+  </g>
+
+  <!-- Card 2: Sea Turtle (CORRECT) -->
+  <g transform="translate(210, 65)">
+    <rect width="170" height="230" rx="5" fill="url(#deepOcean)" stroke="#1A7A6D" stroke-width="1"/>
+    <circle cx="85" cy="100" r="40" fill="url(#bioGlow)"/>
+
+    <!-- Sea Turtle -->
+    <g transform="translate(85, 90)">
+      <ellipse rx="25" ry="18" fill="#1A7A6D" opacity="0.35"/>
+      <!-- Shell pattern -->
+      <path d="M-15,-10 L0,-15 L15,-10" fill="none" stroke="#1A7A6D" stroke-width="0.5" opacity="0.5"/>
+      <path d="M-20,0 L0,-15 L20,0" fill="none" stroke="#1A7A6D" stroke-width="0.5" opacity="0.5"/>
+      <!-- Flippers -->
+      <path d="M-25,5 Q-35,-5 -30,-10" fill="none" stroke="#1A7A6D" stroke-width="1" opacity="0.4"/>
+      <path d="M25,5 Q35,-5 30,-10" fill="none" stroke="#1A7A6D" stroke-width="1" opacity="0.4"/>
+      <!-- Head -->
+      <circle cx="28" cy="-5" r="5" fill="#1A7A6D" opacity="0.3"/>
+      <!-- Tail -->
+      <path d="M-25,5 L-30,10" stroke="#1A7A6D" stroke-width="0.5" opacity="0.3"/>
+    </g>
+
+    <text x="85" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#E8D5B7">Sea Turtle</text>
+    <text x="85" y="183" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A7A6D">سلحفاة بحرية</text>
+
+    <!-- Dot-dash pattern for "han" -->
+    <g transform="translate(30, 195)">
+      <rect x="0" y="-2" width="12" height="4" rx="2" fill="#D4A843"/>
+      <circle cx="20" cy="0" r="3" fill="#D4A843"/>
+      <rect x="28" y="-2" width="12" height="4" rx="2" fill="#D4A843"/>
+    </g>
+    <text x="85" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#D4A843" opacity="0.7">▬●▬ = "han"</text>
+
+    <circle cx="155" cy="15" r="5" fill="#1A7A6D" opacity="0.3"/>
+    <text x="155" y="18" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#1A7A6D">✓</text>
+  </g>
+
+  <!-- Card 3: Anglerfish (WRONG - distractor) -->
+  <g transform="translate(400, 65)">
+    <rect width="170" height="230" rx="5" fill="url(#deepOcean)" stroke="#E07A5F" stroke-width="0.5" opacity="0.5"/>
+
+    <!-- Anglerfish (menacing) -->
+    <g transform="translate(85, 90)">
+      <ellipse rx="22" ry="16" fill="#1E293B" opacity="0.4"/>
+      <!-- Angler light -->
+      <path d="M15,-16 Q20,-25 18,-30" fill="none" stroke="#E07A5F" stroke-width="0.5" opacity="0.4"/>
+      <circle cx="18" cy="-32" r="3" fill="#E07A5F" opacity="0.3"/>
+      <!-- Teeth -->
+      <path d="M22,-5 L25,-2 L22,1" fill="none" stroke="#E07A5F" stroke-width="0.5" opacity="0.3"/>
+      <!-- Eye -->
+      <circle cx="15" cy="-5" r="3" fill="#E07A5F" opacity="0.25"/>
+    </g>
+
+    <text x="85" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#E8D5B7">Anglerfish</text>
+    <text x="85" y="183" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#E07A5F" opacity="0.6">سمكة أبو شص</text>
+
+    <!-- Wrong pattern -->
+    <g transform="translate(30, 195)">
+      <rect x="0" y="-2" width="12" height="4" rx="2" fill="#E07A5F" opacity="0.5"/>
+      <rect x="18" y="-2" width="12" height="4" rx="2" fill="#E07A5F" opacity="0.5"/>
+      <rect x="36" y="-2" width="12" height="4" rx="2" fill="#E07A5F" opacity="0.5"/>
+    </g>
+    <text x="85" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E07A5F" opacity="0.5">▬▬▬ = ???</text>
+
+    <circle cx="155" cy="15" r="5" fill="#E07A5F" opacity="0.2"/>
+    <text x="155" y="18" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#E07A5F">✗</text>
+  </g>
+
+  <!-- Card 4: Seahorse (CORRECT) -->
+  <g transform="translate(590, 65)">
+    <rect width="170" height="230" rx="5" fill="url(#deepOcean)" stroke="#1A7A6D" stroke-width="1"/>
+    <circle cx="85" cy="100" r="40" fill="url(#bioGlow)"/>
+
+    <!-- Seahorse -->
+    <g transform="translate(85, 85)">
+      <path d="M0,-30 Q15,-25 10,-10 Q5,5 0,15 Q-5,25 -8,35 Q-5,40 0,38 Q5,35 8,30" fill="none" stroke="#1A7A6D" stroke-width="1.5" opacity="0.5"/>
+      <!-- Crown -->
+      <path d="M-3,-30 L0,-35 L3,-30" fill="none" stroke="#1A7A6D" stroke-width="0.5" opacity="0.4"/>
+      <!-- Snout -->
+      <path d="M10,-10 L18,-12" fill="none" stroke="#1A7A6D" stroke-width="1" opacity="0.4"/>
+      <!-- Eye -->
+      <circle cx="8" cy="-15" r="2" fill="#D4A843" opacity="0.4"/>
+    </g>
+
+    <text x="85" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#E8D5B7">Seahorse</text>
+    <text x="85" y="183" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A7A6D">فرس البحر</text>
+
+    <!-- Dot-dash for "Al" -->
+    <g transform="translate(40, 195)">
+      <circle cx="0" cy="0" r="3" fill="#D4A843"/>
+      <rect x="10" y="-2" width="12" height="4" rx="2" fill="#D4A843"/>
+    </g>
+    <text x="85" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#D4A843" opacity="0.7">●▬ = "Al"</text>
+
+    <circle cx="155" cy="15" r="5" fill="#1A7A6D" opacity="0.3"/>
+    <text x="155" y="18" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#1A7A6D">✓</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- Card 5: Clownfish (CORRECT) -->
+  <g transform="translate(20, 315)">
+    <rect width="170" height="230" rx="5" fill="url(#deepOcean)" stroke="#1A7A6D" stroke-width="1"/>
+    <circle cx="85" cy="100" r="40" fill="url(#bioGlow)"/>
+
+    <g transform="translate(85, 90)">
+      <ellipse rx="18" ry="12" fill="#D4A843" opacity="0.2"/>
+      <!-- Stripes -->
+      <line x1="-5" y1="-12" x2="-5" y2="12" stroke="#E8D5B7" stroke-width="1.5" opacity="0.3"/>
+      <line x1="8" y1="-10" x2="8" y2="10" stroke="#E8D5B7" stroke-width="1.5" opacity="0.3"/>
+      <!-- Fins -->
+      <path d="M-18,0 Q-22,-8 -15,-10" fill="none" stroke="#D4A843" stroke-width="0.5" opacity="0.3"/>
+      <path d="M0,-12 Q5,-18 10,-12" fill="none" stroke="#D4A843" stroke-width="0.5" opacity="0.3"/>
+      <!-- Eye -->
+      <circle cx="12" cy="-3" r="2" fill="#E8D5B7" opacity="0.4"/>
+    </g>
+
+    <text x="85" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#E8D5B7">Clownfish</text>
+    <text x="85" y="183" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A7A6D">سمكة المهرج</text>
+
+    <g transform="translate(30, 195)">
+      <rect x="0" y="-2" width="12" height="4" rx="2" fill="#D4A843"/>
+      <circle cx="20" cy="0" r="3" fill="#D4A843"/>
+      <circle cx="30" cy="0" r="3" fill="#D4A843"/>
+    </g>
+    <text x="85" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#D4A843" opacity="0.7">▬●● = "lah"</text>
+
+    <circle cx="155" cy="15" r="5" fill="#1A7A6D" opacity="0.3"/>
+    <text x="155" y="18" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#1A7A6D">✓</text>
+  </g>
+
+  <!-- Card 6: Moray Eel (WRONG - distractor) -->
+  <g transform="translate(210, 315)">
+    <rect width="170" height="230" rx="5" fill="url(#deepOcean)" stroke="#E07A5F" stroke-width="0.5" opacity="0.5"/>
+
+    <g transform="translate(85, 90)">
+      <path d="M-30,10 Q-20,-10 0,0 Q20,10 30,-5 Q35,-10 38,-8" fill="none" stroke="#1E293B" stroke-width="2" opacity="0.4"/>
+      <circle cx="-28" cy="8" r="2" fill="#E07A5F" opacity="0.3"/>
+    </g>
+
+    <text x="85" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#E8D5B7">Moray Eel</text>
+    <text x="85" y="183" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#E07A5F" opacity="0.6">ثعبان البحر</text>
+
+    <g transform="translate(30, 195)">
+      <circle cx="0" cy="0" r="3" fill="#E07A5F" opacity="0.5"/>
+      <circle cx="12" cy="0" r="3" fill="#E07A5F" opacity="0.5"/>
+      <circle cx="24" cy="0" r="3" fill="#E07A5F" opacity="0.5"/>
+      <circle cx="36" cy="0" r="3" fill="#E07A5F" opacity="0.5"/>
+    </g>
+    <text x="85" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E07A5F" opacity="0.5">●●●● = ???</text>
+
+    <circle cx="155" cy="15" r="5" fill="#E07A5F" opacity="0.2"/>
+    <text x="155" y="18" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#E07A5F">✗</text>
+  </g>
+
+  <!-- Card 7: Starfish (CORRECT) -->
+  <g transform="translate(400, 315)">
+    <rect width="170" height="230" rx="5" fill="url(#deepOcean)" stroke="#1A7A6D" stroke-width="1"/>
+    <circle cx="85" cy="100" r="40" fill="url(#bioGlow)"/>
+
+    <g transform="translate(85, 90)">
+      <polygon points="0,-20 5,-8 18,-8 8,2 12,15 0,8 -12,15 -8,2 -18,-8 -5,-8" fill="#1A7A6D" opacity="0.3" stroke="#1A7A6D" stroke-width="0.5"/>
+    </g>
+
+    <text x="85" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#E8D5B7">Starfish</text>
+    <text x="85" y="183" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A7A6D">نجم البحر</text>
+
+    <g transform="translate(25, 195)">
+      <circle cx="0" cy="0" r="3" fill="#D4A843"/>
+      <circle cx="12" cy="0" r="3" fill="#D4A843"/>
+      <rect x="20" y="-2" width="12" height="4" rx="2" fill="#D4A843"/>
+      <circle cx="40" cy="0" r="3" fill="#D4A843"/>
+    </g>
+    <text x="85" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#D4A843" opacity="0.7">●●▬● = whole phrase confirmed</text>
+
+    <circle cx="155" cy="15" r="5" fill="#1A7A6D" opacity="0.3"/>
+    <text x="155" y="18" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#1A7A6D">✓</text>
+  </g>
+
+  <!-- Card 8: Dolphin (CORRECT) -->
+  <g transform="translate(590, 315)">
+    <rect width="170" height="230" rx="5" fill="url(#deepOcean)" stroke="#1A7A6D" stroke-width="1"/>
+    <circle cx="85" cy="100" r="40" fill="url(#bioGlow)"/>
+
+    <g transform="translate(85, 85)">
+      <path d="M-25,5 Q-15,-15 5,-18 Q20,-15 30,-5 Q32,0 28,5 Q15,15 0,12 Q-15,10 -25,5 Z" fill="#1A7A6D" opacity="0.3"/>
+      <!-- Beak -->
+      <path d="M30,-5 L38,-8" fill="none" stroke="#1A7A6D" stroke-width="1" opacity="0.4"/>
+      <!-- Fin -->
+      <path d="M0,-18 Q5,-28 10,-18" fill="#1A7A6D" opacity="0.25"/>
+      <!-- Tail -->
+      <path d="M-25,5 Q-32,0 -35,-5 M-25,5 Q-32,10 -35,15" fill="none" stroke="#1A7A6D" stroke-width="0.8" opacity="0.3"/>
+      <!-- Eye -->
+      <circle cx="22" cy="-8" r="2" fill="#D4A843" opacity="0.4"/>
+    </g>
+
+    <text x="85" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#E8D5B7">Dolphin</text>
+    <text x="85" y="183" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A7A6D">دلفين</text>
+
+    <g transform="translate(25, 195)">
+      <circle cx="0" cy="0" r="3" fill="#D4A843"/>
+      <rect x="10" y="-2" width="12" height="4" rx="2" fill="#D4A843"/>
+      <circle cx="30" cy="0" r="3" fill="#D4A843"/>
+      <rect x="38" y="-2" width="12" height="4" rx="2" fill="#D4A843"/>
+    </g>
+    <text x="85" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#D4A843" opacity="0.7">●▬●▬ = confirms pattern</text>
+
+    <circle cx="155" cy="15" r="5" fill="#1A7A6D" opacity="0.3"/>
+    <text x="155" y="18" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#1A7A6D">✓</text>
+  </g>
+
+  <!-- Instruction -->
+  <text x="400" y="575" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#0C2D48" opacity="0.5">Correct creatures (✓) with valid سبحان الله "SubhanAllah" patterns connect to form a whale outline shape.</text>
+  <text x="400" y="590" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.4">Reject distractors (✗). 300gsm C2S cards • Bioluminescent art style • Chapter 3 Code: 3-6-7</text>
+</svg>

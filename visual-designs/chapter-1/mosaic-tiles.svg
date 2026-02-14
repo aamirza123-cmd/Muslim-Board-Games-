@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300">
+  <defs>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A843"/>
+      <stop offset="50%" stop-color="#F0D68A"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+    <pattern id="brickPattern" x="0" y="0" width="20" height="10" patternUnits="userSpaceOnUse">
+      <rect width="20" height="10" fill="#E07A5F" opacity="0.1"/>
+      <line x1="0" y1="5" x2="20" y2="5" stroke="#C0684E" stroke-width="0.3" opacity="0.2"/>
+      <line x1="10" y1="0" x2="10" y2="5" stroke="#C0684E" stroke-width="0.3" opacity="0.2"/>
+      <line x1="0" y1="5" x2="0" y2="10" stroke="#C0684E" stroke-width="0.3" opacity="0.2"/>
+      <line x1="20" y1="5" x2="20" y2="10" stroke="#C0684E" stroke-width="0.3" opacity="0.2"/>
+    </pattern>
+  </defs>
+
+  <!-- Title -->
+  <text x="450" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#0C2D48" font-weight="bold">THE REJECTION WALL — 9-Tile Jigsaw Mosaic (Chapter 1, Puzzle B)</text>
+  <text x="450" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#0C2D48" opacity="0.7">Front: City Wall Mural  |  Back: Scrambled Sentence Pieces</text>
+
+  <!-- === 9 TILES (3x3 Grid) - FRONT SIDE === -->
+  <g transform="translate(15, 55)">
+    <text x="130" y="-5" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#0C2D48" opacity="0.7">FRONT (City Wall Mural)</text>
+
+    <!-- Tile 1 (top-left): Nineveh gate tower -->
+    <g transform="translate(0, 0)">
+      <rect width="85" height="85" rx="2" fill="#E8D5B7" stroke="#C0684E" stroke-width="1"/>
+      <rect width="85" height="85" fill="url(#brickPattern)"/>
+      <!-- Gate tower -->
+      <rect x="25" y="15" width="35" height="55" fill="#E07A5F" opacity="0.4"/>
+      <rect x="30" y="20" width="25" height="20" fill="#0C2D48" opacity="0.15"/>
+      <!-- Crenellations -->
+      <rect x="25" y="10" width="8" height="8" fill="#E07A5F" opacity="0.5"/>
+      <rect x="38" y="10" width="8" height="8" fill="#E07A5F" opacity="0.5"/>
+      <rect x="51" y="10" width="8" height="8" fill="#E07A5F" opacity="0.5"/>
+      <!-- Arch -->
+      <path d="M35,70 Q42,55 50,70" fill="#1E293B" opacity="0.3"/>
+      <text x="42" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#C0684E">1</text>
+    </g>
+
+    <!-- Tile 2 (top-center): City buildings -->
+    <g transform="translate(90, 0)">
+      <rect width="85" height="85" rx="2" fill="#E8D5B7" stroke="#C0684E" stroke-width="1"/>
+      <rect width="85" height="85" fill="url(#brickPattern)"/>
+      <!-- Buildings -->
+      <rect x="10" y="25" width="15" height="45" fill="#E07A5F" opacity="0.35"/>
+      <rect x="30" y="20" width="20" height="50" fill="#E07A5F" opacity="0.4"/>
+      <rect x="55" y="30" width="15" height="40" fill="#E07A5F" opacity="0.35"/>
+      <!-- Windows -->
+      <rect x="34" y="25" width="5" height="5" fill="#D4A843" opacity="0.3"/>
+      <rect x="42" y="25" width="5" height="5" fill="#D4A843" opacity="0.3"/>
+      <rect x="34" y="35" width="5" height="5" fill="#D4A843" opacity="0.3"/>
+      <rect x="42" y="35" width="5" height="5" fill="#D4A843" opacity="0.3"/>
+      <!-- Dome -->
+      <path d="M30,20 Q40,8 50,20" fill="#E07A5F" opacity="0.45"/>
+      <text x="42" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#C0684E">2</text>
+    </g>
+
+    <!-- Tile 3 (top-right): Marketplace -->
+    <g transform="translate(180, 0)">
+      <rect width="85" height="85" rx="2" fill="#E8D5B7" stroke="#C0684E" stroke-width="1"/>
+      <rect width="85" height="85" fill="url(#brickPattern)"/>
+      <!-- Market stalls -->
+      <path d="M10,35 L20,20 L30,35" fill="#E07A5F" opacity="0.3"/>
+      <rect x="12" y="35" width="16" height="20" fill="#E07A5F" opacity="0.2"/>
+      <path d="M40,35 L50,20 L60,35" fill="#E07A5F" opacity="0.3"/>
+      <rect x="42" y="35" width="16" height="20" fill="#E07A5F" opacity="0.2"/>
+      <!-- Idol shapes (small) -->
+      <circle cx="20" cy="42" r="4" fill="#C0684E" opacity="0.3"/>
+      <rect x="47" y="40" width="6" height="8" fill="#C0684E" opacity="0.3"/>
+      <!-- Ground pattern -->
+      <path d="M0,70 L85,70" stroke="#C0684E" stroke-width="0.5" opacity="0.3"/>
+      <text x="42" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#C0684E">3</text>
+    </g>
+
+    <!-- Tile 4 (middle-left): People (silhouettes) turning away -->
+    <g transform="translate(0, 90)">
+      <rect width="85" height="85" rx="2" fill="#E8D5B7" stroke="#C0684E" stroke-width="1"/>
+      <rect width="85" height="85" fill="url(#brickPattern)"/>
+      <!-- Silhouette figures turning away -->
+      <g fill="#1E293B" opacity="0.25">
+        <circle cx="20" cy="30" r="5"/>
+        <path d="M15,35 L15,55 M10,42 L20,42 M15,55 L10,70 M15,55 L20,70"/>
+        <circle cx="45" cy="28" r="5"/>
+        <path d="M45,33 L45,53 M40,40 L50,40 M45,53 L40,68 M45,53 L50,68"/>
+        <circle cx="68" cy="32" r="5"/>
+        <path d="M68,37 L68,57 M63,44 L73,44 M68,57 L63,72 M68,57 L73,72"/>
+      </g>
+      <text x="42" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#C0684E">4</text>
+    </g>
+
+    <!-- Tile 5 (center): Islamic geometric star (central piece) -->
+    <g transform="translate(90, 90)">
+      <rect width="85" height="85" rx="2" fill="#E8D5B7" stroke="#C0684E" stroke-width="1"/>
+      <rect width="85" height="85" fill="url(#brickPattern)"/>
+      <!-- Central 8-pointed star -->
+      <polygon points="42,10 50,30 70,25 55,42 70,60 50,55 42,75 35,55 15,60 30,42 15,25 35,30" fill="none" stroke="#D4A843" stroke-width="1.5" opacity="0.6"/>
+      <polygon points="42,20 48,35 62,32 52,42 62,53 48,50 42,65 37,50 23,53 33,42 23,32 37,35" fill="#D4A843" opacity="0.15"/>
+      <circle cx="42" cy="42" r="5" fill="#D4A843" opacity="0.2"/>
+      <text x="42" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#C0684E">5</text>
+    </g>
+
+    <!-- Tile 6 (middle-right): Lightning/warning signs -->
+    <g transform="translate(180, 90)">
+      <rect width="85" height="85" rx="2" fill="#E8D5B7" stroke="#C0684E" stroke-width="1"/>
+      <rect width="85" height="85" fill="url(#brickPattern)"/>
+      <!-- Dark clouds -->
+      <ellipse cx="42" cy="20" rx="25" ry="10" fill="#1E293B" opacity="0.15"/>
+      <!-- Lightning -->
+      <path d="M42,30 L38,42 L45,40 L40,55" fill="none" stroke="#D4A843" stroke-width="1.5" opacity="0.5"/>
+      <!-- Worried people below -->
+      <g fill="#1E293B" opacity="0.2">
+        <circle cx="25" cy="60" r="4"/>
+        <circle cx="42" cy="62" r="4"/>
+        <circle cx="60" cy="60" r="4"/>
+      </g>
+      <text x="42" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#C0684E">6</text>
+    </g>
+
+    <!-- Tile 7 (bottom-left): River/water -->
+    <g transform="translate(0, 180)">
+      <rect width="85" height="85" rx="2" fill="#E8D5B7" stroke="#C0684E" stroke-width="1"/>
+      <rect width="85" height="85" fill="url(#brickPattern)"/>
+      <!-- River/water waves -->
+      <path d="M0,40 Q15,30 30,40 Q45,50 60,40 Q75,30 85,40" fill="none" stroke="#0C2D48" stroke-width="1" opacity="0.3"/>
+      <path d="M0,50 Q15,40 30,50 Q45,60 60,50 Q75,40 85,50" fill="none" stroke="#0C2D48" stroke-width="1" opacity="0.25"/>
+      <path d="M0,60 Q15,50 30,60 Q45,70 60,60 Q75,50 85,60" fill="none" stroke="#0C2D48" stroke-width="1" opacity="0.2"/>
+      <!-- Small boat -->
+      <path d="M35,30 Q42,25 50,30 L48,35 L37,35 Z" fill="#C0684E" opacity="0.3"/>
+      <line x1="42" y1="35" x2="42" y2="18" stroke="#C0684E" stroke-width="0.5" opacity="0.3"/>
+      <text x="42" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#C0684E">7</text>
+    </g>
+
+    <!-- Tile 8 (bottom-center): Harbor/departure -->
+    <g transform="translate(90, 180)">
+      <rect width="85" height="85" rx="2" fill="#E8D5B7" stroke="#C0684E" stroke-width="1"/>
+      <rect width="85" height="85" fill="url(#brickPattern)"/>
+      <!-- Harbor pier -->
+      <rect x="0" y="50" width="85" height="5" fill="#C0684E" opacity="0.25"/>
+      <rect x="15" y="50" width="4" height="20" fill="#C0684E" opacity="0.2"/>
+      <rect x="60" y="50" width="4" height="20" fill="#C0684E" opacity="0.2"/>
+      <!-- Ship departing -->
+      <g transform="translate(50, 30)">
+        <path d="M-15,10 Q-12,0 0,-2 Q12,0 15,10 Z" fill="#C0684E" opacity="0.3"/>
+        <line x1="0" y1="10" x2="0" y2="-10" stroke="#C0684E" stroke-width="0.5" opacity="0.3"/>
+        <path d="M0,-10 L10,-5 L0,0" fill="#C0684E" opacity="0.2"/>
+      </g>
+      <!-- Silhouette walking to ship -->
+      <circle cx="25" cy="42" r="3" fill="#1E293B" opacity="0.2"/>
+      <line x1="25" y1="45" x2="25" y2="50" stroke="#1E293B" stroke-width="1" opacity="0.2"/>
+      <text x="42" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#C0684E">8</text>
+    </g>
+
+    <!-- Tile 9 (bottom-right): Nineveh receding view -->
+    <g transform="translate(180, 180)">
+      <rect width="85" height="85" rx="2" fill="#E8D5B7" stroke="#C0684E" stroke-width="1"/>
+      <rect width="85" height="85" fill="url(#brickPattern)"/>
+      <!-- Distant city silhouette -->
+      <g fill="#E07A5F" opacity="0.25">
+        <rect x="10" y="35" width="8" height="25"/>
+        <rect x="20" y="30" width="10" height="30"/>
+        <rect x="32" y="38" width="8" height="22"/>
+        <rect x="42" y="32" width="12" height="28"/>
+        <rect x="56" y="36" width="8" height="24"/>
+        <rect x="66" y="40" width="8" height="20"/>
+      </g>
+      <!-- Sunset/horizon -->
+      <circle cx="42" cy="15" r="12" fill="#D4A843" opacity="0.15"/>
+      <!-- Footprints leading away -->
+      <circle cx="30" cy="70" r="1.5" fill="#C0684E" opacity="0.2"/>
+      <circle cx="40" cy="68" r="1.5" fill="#C0684E" opacity="0.2"/>
+      <circle cx="50" cy="70" r="1.5" fill="#C0684E" opacity="0.2"/>
+      <circle cx="60" cy="68" r="1.5" fill="#C0684E" opacity="0.2"/>
+      <text x="42" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#C0684E">9</text>
+    </g>
+  </g>
+
+  <!-- === BACK SIDE (Sentence Pieces) === -->
+  <g transform="translate(570, 55)">
+    <text x="130" y="-5" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#0C2D48" opacity="0.7">BACK (Scrambled Sentence)</text>
+
+    <!-- Back tiles with sentence fragments -->
+    <!-- "The people of Nineveh were more than one hundred thousand" -->
+    <g transform="translate(0, 0)">
+      <rect width="85" height="85" rx="2" fill="#0C2D48" stroke="#D4A843" stroke-width="0.5"/>
+      <text x="42" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#E8D5B7">"The</text>
+      <text x="42" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#E8D5B7">people"</text>
+      <text x="42" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#D4A843">1</text>
+    </g>
+    <g transform="translate(90, 0)">
+      <rect width="85" height="85" rx="2" fill="#0C2D48" stroke="#D4A843" stroke-width="0.5"/>
+      <text x="42" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#E8D5B7">"of</text>
+      <text x="42" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#E8D5B7">Nineveh"</text>
+      <text x="42" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#D4A843">2</text>
+    </g>
+    <g transform="translate(180, 0)">
+      <rect width="85" height="85" rx="2" fill="#0C2D48" stroke="#D4A843" stroke-width="0.5"/>
+      <text x="42" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#E8D5B7">"were</text>
+      <text x="42" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#E8D5B7">more"</text>
+      <text x="42" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#D4A843">3</text>
+    </g>
+    <g transform="translate(0, 90)">
+      <rect width="85" height="85" rx="2" fill="#0C2D48" stroke="#D4A843" stroke-width="0.5"/>
+      <text x="42" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#E8D5B7">"than"</text>
+      <text x="42" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#D4A843">4</text>
+    </g>
+    <g transform="translate(90, 90)">
+      <rect width="85" height="85" rx="2" fill="#0C2D48" stroke="#D4A843" stroke-width="0.5"/>
+      <text x="42" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#E8D5B7">"one</text>
+      <text x="42" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#E8D5B7">hundred"</text>
+      <text x="42" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#D4A843">5</text>
+    </g>
+    <g transform="translate(180, 90)">
+      <rect width="85" height="85" rx="2" fill="#0C2D48" stroke="#D4A843" stroke-width="0.5"/>
+      <text x="42" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#E8D5B7">"thousand"</text>
+      <text x="42" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#D4A843">6</text>
+    </g>
+    <g transform="translate(0, 180)">
+      <rect width="85" height="85" rx="2" fill="#0C2D48" stroke="#D4A843" stroke-width="0.5"/>
+      <text x="42" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#D4A843">Quran</text>
+      <text x="42" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#D4A843">37:147</text>
+      <text x="42" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#D4A843">7</text>
+    </g>
+    <g transform="translate(90, 180)">
+      <rect width="85" height="85" rx="2" fill="#0C2D48" stroke="#D4A843" stroke-width="0.5"/>
+      <text x="42" y="35" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="11" fill="#D4A843">وَأَرْسَلْنَاهُ</text>
+      <text x="42" y="52" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="11" fill="#D4A843">إِلَىٰ مِائَةِ</text>
+      <text x="42" y="68" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="11" fill="#D4A843">أَلْفٍ أَوْ يَزِيدُونَ</text>
+      <text x="42" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#D4A843">8</text>
+    </g>
+    <g transform="translate(180, 180)">
+      <rect width="85" height="85" rx="2" fill="#0C2D48" stroke="#D4A843" stroke-width="0.5"/>
+      <text x="42" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#E8D5B7">"or even</text>
+      <text x="42" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#E8D5B7">more"</text>
+      <text x="42" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#D4A843">9</text>
+    </g>
+  </g>
+</svg>

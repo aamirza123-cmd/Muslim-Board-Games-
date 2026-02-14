@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A843"/>
+      <stop offset="50%" stop-color="#F0D68A"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+    <linearGradient id="tileGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C2D48"/>
+      <stop offset="100%" stop-color="#0A2240"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Title -->
+  <text x="400" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#0C2D48" font-weight="bold">THE DU'A THAT SAVED A PROPHET — Word Assembly Tiles</text>
+  <text x="400" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#0C2D48" opacity="0.7">Chapter 3, Puzzle C — Assemble the complete du'a. 12 correct tiles + 3 distractors = 15 total</text>
+
+  <!-- The complete du'a for reference -->
+  <g transform="translate(50, 55)">
+    <rect width="700" height="35" rx="5" fill="#0C2D48" opacity="0.05" stroke="#D4A843" stroke-width="0.5"/>
+    <text x="350" y="15" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="14" fill="#D4A843">لَا إِلٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ</text>
+    <text x="350" y="30" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#0C2D48" opacity="0.6">"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers." — Quran 21:87</text>
+  </g>
+
+  <!-- === CORRECT TILES (12) - 50x25mm each === -->
+  <!-- Row 1: Arabic words -->
+  <g transform="translate(30, 110)">
+    <text x="0" y="-5" font-family="Georgia, serif" font-size="10" fill="#0C2D48" font-weight="bold">Correct Du'a Tiles (Arabic + Transliteration)</text>
+  </g>
+
+  <!-- Tile 1: لَا -->
+  <g transform="translate(30, 120)">
+    <rect width="100" height="50" rx="4" fill="url(#tileGrad)" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="50" y="25" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="18" fill="#D4A843">لَا</text>
+    <text x="50" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7" opacity="0.7">La</text>
+    <text x="8" y="12" font-family="Georgia, serif" font-size="6" fill="#D4A843" opacity="0.5">1</text>
+  </g>
+
+  <!-- Tile 2: إِلٰهَ -->
+  <g transform="translate(140, 120)">
+    <rect width="100" height="50" rx="4" fill="url(#tileGrad)" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="50" y="25" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="18" fill="#D4A843">إِلٰهَ</text>
+    <text x="50" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7" opacity="0.7">ilaha</text>
+    <text x="8" y="12" font-family="Georgia, serif" font-size="6" fill="#D4A843" opacity="0.5">2</text>
+  </g>
+
+  <!-- Tile 3: إِلَّا -->
+  <g transform="translate(250, 120)">
+    <rect width="100" height="50" rx="4" fill="url(#tileGrad)" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="50" y="25" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="18" fill="#D4A843">إِلَّا</text>
+    <text x="50" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7" opacity="0.7">illa</text>
+    <text x="8" y="12" font-family="Georgia, serif" font-size="6" fill="#D4A843" opacity="0.5">3</text>
+  </g>
+
+  <!-- Tile 4: أَنْتَ -->
+  <g transform="translate(360, 120)">
+    <rect width="100" height="50" rx="4" fill="url(#tileGrad)" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="50" y="25" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="18" fill="#D4A843">أَنْتَ</text>
+    <text x="50" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7" opacity="0.7">anta</text>
+    <text x="8" y="12" font-family="Georgia, serif" font-size="6" fill="#D4A843" opacity="0.5">4</text>
+  </g>
+
+  <!-- Tile 5: سُبْحَانَكَ -->
+  <g transform="translate(470, 120)">
+    <rect width="120" height="50" rx="4" fill="url(#tileGrad)" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="60" y="25" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="16" fill="#D4A843">سُبْحَانَكَ</text>
+    <text x="60" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7" opacity="0.7">subhanaka</text>
+    <text x="8" y="12" font-family="Georgia, serif" font-size="6" fill="#D4A843" opacity="0.5">5</text>
+  </g>
+
+  <!-- Tile 6: إِنِّي -->
+  <g transform="translate(600, 120)">
+    <rect width="100" height="50" rx="4" fill="url(#tileGrad)" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="50" y="25" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="18" fill="#D4A843">إِنِّي</text>
+    <text x="50" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7" opacity="0.7">inni</text>
+    <text x="8" y="12" font-family="Georgia, serif" font-size="6" fill="#D4A843" opacity="0.5">6</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- Tile 7: كُنْتُ -->
+  <g transform="translate(30, 185)">
+    <rect width="100" height="50" rx="4" fill="url(#tileGrad)" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="50" y="25" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="18" fill="#D4A843">كُنْتُ</text>
+    <text x="50" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7" opacity="0.7">kuntu</text>
+    <text x="8" y="12" font-family="Georgia, serif" font-size="6" fill="#D4A843" opacity="0.5">7</text>
+  </g>
+
+  <!-- Tile 8: مِنَ -->
+  <g transform="translate(140, 185)">
+    <rect width="100" height="50" rx="4" fill="url(#tileGrad)" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="50" y="25" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="18" fill="#D4A843">مِنَ</text>
+    <text x="50" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7" opacity="0.7">mina</text>
+    <text x="8" y="12" font-family="Georgia, serif" font-size="6" fill="#D4A843" opacity="0.5">8</text>
+  </g>
+
+  <!-- Tile 9: الظَّالِمِينَ -->
+  <g transform="translate(250, 185)">
+    <rect width="130" height="50" rx="4" fill="url(#tileGrad)" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="65" y="25" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="16" fill="#D4A843">الظَّالِمِينَ</text>
+    <text x="65" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7" opacity="0.7">az-zalimeen</text>
+    <text x="8" y="12" font-family="Georgia, serif" font-size="6" fill="#D4A843" opacity="0.5">9</text>
+  </g>
+
+  <!-- === DISTRACTOR TILES (3) === -->
+  <g transform="translate(30, 275)">
+    <text x="0" y="-5" font-family="Georgia, serif" font-size="10" fill="#E07A5F" font-weight="bold">Distractor Tiles (do not belong in du'a)</text>
+  </g>
+
+  <!-- Distractor 1 -->
+  <g transform="translate(30, 285)">
+    <rect width="100" height="50" rx="4" fill="#1E293B" stroke="#E07A5F" stroke-width="0.5" opacity="0.7"/>
+    <text x="50" y="25" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="18" fill="#E07A5F" opacity="0.7">وَقَالَ</text>
+    <text x="50" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7" opacity="0.5">wa qala</text>
+    <text x="8" y="12" font-family="Georgia, serif" font-size="6" fill="#E07A5F" opacity="0.5">D1</text>
+  </g>
+
+  <!-- Distractor 2 -->
+  <g transform="translate(140, 285)">
+    <rect width="100" height="50" rx="4" fill="#1E293B" stroke="#E07A5F" stroke-width="0.5" opacity="0.7"/>
+    <text x="50" y="25" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="18" fill="#E07A5F" opacity="0.7">لَهُمْ</text>
+    <text x="50" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7" opacity="0.5">lahum</text>
+    <text x="8" y="12" font-family="Georgia, serif" font-size="6" fill="#E07A5F" opacity="0.5">D2</text>
+  </g>
+
+  <!-- Distractor 3 -->
+  <g transform="translate(250, 285)">
+    <rect width="100" height="50" rx="4" fill="#1E293B" stroke="#E07A5F" stroke-width="0.5" opacity="0.7"/>
+    <text x="50" y="25" text-anchor="middle" font-family="'Traditional Arabic', serif" font-size="18" fill="#E07A5F" opacity="0.7">فِيهَا</text>
+    <text x="50" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#E8D5B7" opacity="0.5">fiha</text>
+    <text x="8" y="12" font-family="Georgia, serif" font-size="6" fill="#E07A5F" opacity="0.5">D3</text>
+  </g>
+
+  <!-- Hidden word revelation -->
+  <g transform="translate(50, 370)">
+    <rect width="700" height="110" rx="8" fill="#0C2D48" stroke="url(#goldFoil)" stroke-width="1.5"/>
+
+    <text x="350" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#D4A843" font-weight="bold" letter-spacing="2">HIDDEN WORD REVEAL</text>
+    <text x="350" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#E8D5B7" opacity="0.8">First letter of each correct word in order spells:</text>
+
+    <!-- First letters highlighted -->
+    <g transform="translate(110, 55)">
+      <text font-family="'Traditional Arabic', serif" font-size="16" fill="#D4A843">
+        <tspan dx="0" font-weight="bold">ل</tspan><tspan dx="15">إ</tspan><tspan dx="15">إ</tspan><tspan dx="15">أ</tspan><tspan dx="15">س</tspan><tspan dx="15">إ</tspan><tspan dx="15">ك</tspan><tspan dx="15">م</tspan><tspan dx="15">ا</tspan>
+      </text>
+    </g>
+
+    <text x="350" y="85" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#E8D5B7" opacity="0.7">Then pause for the "Moment of Reflection" — recite the du'a together</text>
+    <text x="350" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#D4A843" opacity="0.5">2mm greyboard • Die-cut 50×25mm • Gold border • Gloss lamination</text>
+  </g>
+</svg>

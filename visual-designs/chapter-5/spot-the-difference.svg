@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500">
+  <defs>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A843"/>
+      <stop offset="50%" stop-color="#F0D68A"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+    <linearGradient id="sunriseGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0D68A" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#E8D5B7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Title -->
+  <text x="450" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#0C2D48" font-weight="bold">THE BROKEN IDOLS — Spot the Difference</text>
+  <text x="450" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#0C2D48" opacity="0.7">Chapter 5, Puzzle A — Compare Nineveh BEFORE and AFTER. Find all differences showing transformation.</text>
+
+  <!-- === SCENE A: NINEVEH BEFORE (with idols, dark, unjust) === -->
+  <g transform="translate(20, 60)">
+    <text x="210" y="15" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#E07A5F" font-weight="bold">BEFORE — The Stubborn City</text>
+    <rect width="420" height="380" rx="5" fill="#E8D5B7" stroke="#E07A5F" stroke-width="1"/>
+
+    <!-- Dark sky -->
+    <rect width="420" height="120" fill="#1E293B" opacity="0.3" rx="5"/>
+    <!-- Dark clouds -->
+    <ellipse cx="100" cy="40" rx="60" ry="20" fill="#1E293B" opacity="0.2"/>
+    <ellipse cx="300" cy="50" rx="70" ry="22" fill="#1E293B" opacity="0.18"/>
+
+    <!-- Buildings -->
+    <rect x="30" y="130" width="50" height="100" fill="#E07A5F" opacity="0.4"/>
+    <rect x="35" y="135" width="15" height="15" fill="#1E293B" opacity="0.15"/>
+    <rect x="35" y="160" width="15" height="15" fill="#1E293B" opacity="0.15"/>
+
+    <rect x="100" y="110" width="60" height="120" fill="#E07A5F" opacity="0.45"/>
+    <path d="M100,110 Q130,90 160,110" fill="#E07A5F" opacity="0.5"/>
+    <rect x="110" y="120" width="15" height="15" fill="#1E293B" opacity="0.15"/>
+    <rect x="135" y="120" width="15" height="15" fill="#1E293B" opacity="0.15"/>
+
+    <rect x="180" y="120" width="55" height="110" fill="#E07A5F" opacity="0.42"/>
+    <rect x="190" y="130" width="12" height="12" fill="#1E293B" opacity="0.15"/>
+    <rect x="210" y="130" width="12" height="12" fill="#1E293B" opacity="0.15"/>
+
+    <rect x="260" y="100" width="70" height="130" fill="#E07A5F" opacity="0.47"/>
+    <path d="M260,100 Q295,75 330,100" fill="#E07A5F" opacity="0.52"/>
+    <rect x="275" y="110" width="15" height="15" fill="#1E293B" opacity="0.15"/>
+    <rect x="300" y="110" width="15" height="15" fill="#1E293B" opacity="0.15"/>
+
+    <rect x="350" y="125" width="50" height="105" fill="#E07A5F" opacity="0.4"/>
+
+    <!-- IDOL 1 (triangle/obelisk) - DIFFERENCE: present here, absent in "after" -->
+    <polygon points="55,120 45,130 65,130" fill="#8B6B4A" opacity="0.5"/>
+    <rect x="52" y="115" width="6" height="5" fill="#8B6B4A" opacity="0.5"/>
+
+    <!-- IDOL 2 (statue shape on building) -->
+    <circle cx="295" cy="88" r="6" fill="#8B6B4A" opacity="0.5"/>
+    <rect x="291" y="75" width="8" height="13" fill="#8B6B4A" opacity="0.5"/>
+
+    <!-- IDOL 3 (pillar with figure) -->
+    <rect x="195" y="100" width="6" height="20" fill="#8B6B4A" opacity="0.5"/>
+    <circle cx="198" cy="96" r="5" fill="#8B6B4A" opacity="0.5"/>
+
+    <!-- UNBALANCED SCALES (injustice) - DIFFERENCE -->
+    <g transform="translate(370, 100)">
+      <line x1="0" y1="0" x2="0" y2="-15" stroke="#8B6B4A" stroke-width="1" opacity="0.5"/>
+      <line x1="-12" y1="-5" x2="12" y2="-15" stroke="#8B6B4A" stroke-width="1" opacity="0.5"/>
+      <path d="M-16,-5 Q-12,-2 -8,-5" fill="none" stroke="#8B6B4A" stroke-width="0.5" opacity="0.4"/>
+      <path d="M8,-15 Q12,-12 16,-15" fill="none" stroke="#8B6B4A" stroke-width="0.5" opacity="0.4"/>
+    </g>
+
+    <!-- CLOSED DOORS - DIFFERENCE -->
+    <rect x="118" y="200" width="20" height="28" fill="#8B6B4A" opacity="0.4"/>
+    <circle cx="134" cy="214" r="1.5" fill="#D4A843" opacity="0.3"/>
+    <rect x="285" y="195" width="22" height="30" fill="#8B6B4A" opacity="0.4"/>
+    <circle cx="303" cy="210" r="1.5" fill="#D4A843" opacity="0.3"/>
+
+    <!-- Ground (dark/barren) -->
+    <rect x="0" y="230" width="420" height="150" fill="#C0684E" opacity="0.15" rx="0 0 5 5"/>
+
+    <!-- People looking sad/away -->
+    <g fill="#1E293B" opacity="0.2">
+      <circle cx="80" cy="260" r="5"/>
+      <line x1="80" y1="265" x2="80" y2="290" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="200" cy="265" r="5"/>
+      <line x1="200" y1="270" x2="200" y2="295" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="320" cy="258" r="5"/>
+      <line x1="320" y1="263" x2="320" y2="288" stroke="#1E293B" stroke-width="1"/>
+    </g>
+
+    <!-- Darkness overlay -->
+    <rect width="420" height="380" fill="#1E293B" opacity="0.08" rx="5"/>
+
+    <!-- Label: differences circled -->
+    <g fill="none" stroke="#E07A5F" stroke-width="1" stroke-dasharray="3,2" opacity="0.6">
+      <circle cx="55" cy="120" r="18"/><!-- Idol 1 -->
+      <circle cx="295" cy="88" r="15"/><!-- Idol 2 -->
+      <circle cx="198" cy="100" r="14"/><!-- Idol 3 -->
+      <circle cx="370" cy="95" r="18"/><!-- Scales -->
+      <circle cx="128" cy="210" r="18"/><!-- Door 1 -->
+      <circle cx="296" cy="207" r="18"/><!-- Door 2 -->
+    </g>
+  </g>
+
+  <!-- === SCENE B: NINEVEH AFTER (idols removed, light, just) === -->
+  <g transform="translate(460, 60)">
+    <text x="210" y="15" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#1A7A6D" font-weight="bold">AFTER — The Repentant City</text>
+    <rect width="420" height="380" rx="5" fill="#E8D5B7" stroke="#1A7A6D" stroke-width="1"/>
+
+    <!-- Bright sky with sunrise -->
+    <rect width="420" height="120" fill="url(#sunriseGrad)" rx="5"/>
+    <!-- Sun/light -->
+    <circle cx="210" cy="30" r="25" fill="#D4A843" opacity="0.2"/>
+    <circle cx="210" cy="30" r="15" fill="#D4A843" opacity="0.15"/>
+    <!-- Light rays -->
+    <g stroke="#D4A843" stroke-width="0.5" opacity="0.2">
+      <line x1="210" y1="55" x2="210" y2="75"/>
+      <line x1="185" y1="50" x2="175" y2="65"/>
+      <line x1="235" y1="50" x2="245" y2="65"/>
+      <line x1="170" y1="35" x2="155" y2="40"/>
+      <line x1="250" y1="35" x2="265" y2="40"/>
+    </g>
+
+    <!-- Same buildings (slightly brighter) -->
+    <rect x="30" y="130" width="50" height="100" fill="#E07A5F" opacity="0.35"/>
+    <rect x="35" y="135" width="15" height="15" fill="#D4A843" opacity="0.1"/>
+    <rect x="35" y="160" width="15" height="15" fill="#D4A843" opacity="0.1"/>
+
+    <rect x="100" y="110" width="60" height="120" fill="#E07A5F" opacity="0.4"/>
+    <path d="M100,110 Q130,90 160,110" fill="#E07A5F" opacity="0.45"/>
+    <rect x="110" y="120" width="15" height="15" fill="#D4A843" opacity="0.1"/>
+    <rect x="135" y="120" width="15" height="15" fill="#D4A843" opacity="0.1"/>
+
+    <rect x="180" y="120" width="55" height="110" fill="#E07A5F" opacity="0.37"/>
+    <rect x="190" y="130" width="12" height="12" fill="#D4A843" opacity="0.1"/>
+    <rect x="210" y="130" width="12" height="12" fill="#D4A843" opacity="0.1"/>
+
+    <rect x="260" y="100" width="70" height="130" fill="#E07A5F" opacity="0.42"/>
+    <path d="M260,100 Q295,75 330,100" fill="#E07A5F" opacity="0.47"/>
+    <rect x="275" y="110" width="15" height="15" fill="#D4A843" opacity="0.1"/>
+    <rect x="300" y="110" width="15" height="15" fill="#D4A843" opacity="0.1"/>
+
+    <rect x="350" y="125" width="50" height="105" fill="#E07A5F" opacity="0.35"/>
+
+    <!-- NO IDOLS (removed) — empty pedestals -->
+    <rect x="48" y="126" width="14" height="4" fill="#C0684E" opacity="0.2"/>
+    <!-- Small flowers/plants where idols were -->
+    <path d="M55,126 Q53,120 50,118 Q55,120 58,118 Q55,120 55,126" fill="#1A7A6D" opacity="0.3"/>
+
+    <!-- BALANCED SCALES (justice) - DIFFERENCE -->
+    <g transform="translate(370, 100)">
+      <line x1="0" y1="0" x2="0" y2="-15" stroke="#1A7A6D" stroke-width="1" opacity="0.5"/>
+      <line x1="-12" y1="-10" x2="12" y2="-10" stroke="#1A7A6D" stroke-width="1" opacity="0.5"/>
+      <path d="M-16,-10 Q-12,-7 -8,-10" fill="none" stroke="#1A7A6D" stroke-width="0.5" opacity="0.4"/>
+      <path d="M8,-10 Q12,-7 16,-10" fill="none" stroke="#1A7A6D" stroke-width="0.5" opacity="0.4"/>
+    </g>
+
+    <!-- OPEN DOORS (welcoming) - DIFFERENCE -->
+    <rect x="112" y="200" width="10" height="28" fill="#C0684E" opacity="0.2" transform="skewY(-5)"/>
+    <rect x="132" y="200" width="10" height="28" fill="#C0684E" opacity="0.2" transform="skewY(5)"/>
+    <!-- Light from door -->
+    <rect x="122" y="202" width="10" height="26" fill="#D4A843" opacity="0.1"/>
+
+    <rect x="280" y="195" width="10" height="30" fill="#C0684E" opacity="0.2" transform="skewY(-5)"/>
+    <rect x="300" y="195" width="10" height="30" fill="#C0684E" opacity="0.2" transform="skewY(5)"/>
+    <rect x="290" y="197" width="10" height="28" fill="#D4A843" opacity="0.1"/>
+
+    <!-- Ground (green/lush) -->
+    <rect x="0" y="230" width="420" height="150" fill="#1A7A6D" opacity="0.08" rx="0 0 5 5"/>
+
+    <!-- People in prayer/celebration -->
+    <g fill="#1A7A6D" opacity="0.2">
+      <circle cx="80" cy="260" r="5"/>
+      <line x1="80" y1="265" x2="80" y2="290" stroke="#1A7A6D" stroke-width="1"/>
+      <!-- Raised hands (prayer) -->
+      <path d="M75,272 Q72,265 74,260" fill="none" stroke="#1A7A6D" stroke-width="0.5"/>
+      <path d="M85,272 Q88,265 86,260" fill="none" stroke="#1A7A6D" stroke-width="0.5"/>
+
+      <circle cx="200" cy="265" r="5"/>
+      <line x1="200" y1="270" x2="200" y2="295" stroke="#1A7A6D" stroke-width="1"/>
+      <path d="M195,277 Q192,270 194,265" fill="none" stroke="#1A7A6D" stroke-width="0.5"/>
+      <path d="M205,277 Q208,270 206,265" fill="none" stroke="#1A7A6D" stroke-width="0.5"/>
+
+      <circle cx="320" cy="258" r="5"/>
+      <line x1="320" y1="263" x2="320" y2="288" stroke="#1A7A6D" stroke-width="1"/>
+      <path d="M315,270 Q312,263 314,258" fill="none" stroke="#1A7A6D" stroke-width="0.5"/>
+      <path d="M325,270 Q328,263 326,258" fill="none" stroke="#1A7A6D" stroke-width="0.5"/>
+    </g>
+
+    <!-- Difference circles -->
+    <g fill="none" stroke="#1A7A6D" stroke-width="1" stroke-dasharray="3,2" opacity="0.6">
+      <circle cx="55" cy="120" r="18"/>
+      <circle cx="295" cy="88" r="15"/>
+      <circle cx="198" cy="100" r="14"/>
+      <circle cx="370" cy="95" r="18"/>
+      <circle cx="128" cy="210" r="18"/>
+      <circle cx="296" cy="207" r="18"/>
+    </g>
+  </g>
+
+  <!-- Differences checklist -->
+  <g transform="translate(200, 460)">
+    <text x="250" y="0" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#0C2D48" font-weight="bold">DIFFERENCES: 1) Idols removed 2) Scales balanced 3) Doors opened 4) Darkness → Light 5) Sadness → Prayer 6) Barren → Green</text>
+    <text x="250" y="15" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.5">A4 City Scene Cards • 300gsm C2S • Chapter 5 Code: 9-3-6</text>
+  </g>
+</svg>

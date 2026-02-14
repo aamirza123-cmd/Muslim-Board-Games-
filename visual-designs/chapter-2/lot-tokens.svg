@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="woodGrain" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="#C4956A"/>
+      <stop offset="20%" stop-color="#B8895E"/>
+      <stop offset="40%" stop-color="#D4A87A"/>
+      <stop offset="60%" stop-color="#B8895E"/>
+      <stop offset="80%" stop-color="#C4956A"/>
+      <stop offset="100%" stop-color="#B08050"/>
+    </linearGradient>
+    <linearGradient id="woodGrainDark" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#8B6B4A"/>
+      <stop offset="50%" stop-color="#9B7B5A"/>
+      <stop offset="100%" stop-color="#8B6B4A"/>
+    </linearGradient>
+    <pattern id="woodLines" x="0" y="0" width="60" height="5" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="2" x2="60" y2="3" stroke="#A07850" stroke-width="0.3" opacity="0.3"/>
+    </pattern>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A843"/>
+      <stop offset="50%" stop-color="#F0D68A"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Title -->
+  <text x="400" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#0C2D48" font-weight="bold">DRAWING OF LOTS — 12 Lot Tokens</text>
+  <text x="400" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#0C2D48" opacity="0.7">Chapter 2, Puzzle B — Use logic clues to identify Yunus's token (reverse reads "Dhun-Nun")</text>
+
+  <!-- === 12 LOT TOKENS (3 rows of 4) === -->
+  <!-- Each token is a rounded rectangle with woodgrain texture -->
+
+  <!-- Row 1 -->
+  <!-- Token 1: Merchant -->
+  <g transform="translate(50, 70)">
+    <rect width="140" height="55" rx="8" fill="url(#woodGrain)" stroke="#8B6B4A" stroke-width="1.5"/>
+    <rect width="140" height="55" rx="8" fill="url(#woodLines)"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#4A3520" font-weight="bold">تَاجِر</text>
+    <text x="70" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A4530">Merchant</text>
+    <circle cx="15" cy="28" r="8" fill="none" stroke="#8B6B4A" stroke-width="0.5"/>
+    <text x="15" y="31" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A">1</text>
+  </g>
+
+  <!-- Token 2: Sailor -->
+  <g transform="translate(210, 70)">
+    <rect width="140" height="55" rx="8" fill="url(#woodGrain)" stroke="#8B6B4A" stroke-width="1.5"/>
+    <rect width="140" height="55" rx="8" fill="url(#woodLines)"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#4A3520" font-weight="bold">بَحَّار</text>
+    <text x="70" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A4530">Sailor</text>
+    <circle cx="15" cy="28" r="8" fill="none" stroke="#8B6B4A" stroke-width="0.5"/>
+    <text x="15" y="31" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A">2</text>
+  </g>
+
+  <!-- Token 3: Scholar -->
+  <g transform="translate(370, 70)">
+    <rect width="140" height="55" rx="8" fill="url(#woodGrain)" stroke="#8B6B4A" stroke-width="1.5"/>
+    <rect width="140" height="55" rx="8" fill="url(#woodLines)"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#4A3520" font-weight="bold">عَالِم</text>
+    <text x="70" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A4530">Scholar</text>
+    <circle cx="15" cy="28" r="8" fill="none" stroke="#8B6B4A" stroke-width="0.5"/>
+    <text x="15" y="31" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A">3</text>
+  </g>
+
+  <!-- Token 4: Traveler -->
+  <g transform="translate(530, 70)">
+    <rect width="140" height="55" rx="8" fill="url(#woodGrain)" stroke="#8B6B4A" stroke-width="1.5"/>
+    <rect width="140" height="55" rx="8" fill="url(#woodLines)"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#4A3520" font-weight="bold">مُسَافِر</text>
+    <text x="70" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A4530">Traveler</text>
+    <circle cx="15" cy="28" r="8" fill="none" stroke="#8B6B4A" stroke-width="0.5"/>
+    <text x="15" y="31" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A">4</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- Token 5: Carpenter -->
+  <g transform="translate(50, 150)">
+    <rect width="140" height="55" rx="8" fill="url(#woodGrain)" stroke="#8B6B4A" stroke-width="1.5"/>
+    <rect width="140" height="55" rx="8" fill="url(#woodLines)"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#4A3520" font-weight="bold">نَجَّار</text>
+    <text x="70" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A4530">Carpenter</text>
+    <circle cx="15" cy="28" r="8" fill="none" stroke="#8B6B4A" stroke-width="0.5"/>
+    <text x="15" y="31" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A">5</text>
+  </g>
+
+  <!-- Token 6: Fisherman -->
+  <g transform="translate(210, 150)">
+    <rect width="140" height="55" rx="8" fill="url(#woodGrain)" stroke="#8B6B4A" stroke-width="1.5"/>
+    <rect width="140" height="55" rx="8" fill="url(#woodLines)"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#4A3520" font-weight="bold">صَيَّاد</text>
+    <text x="70" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A4530">Fisherman</text>
+    <circle cx="15" cy="28" r="8" fill="none" stroke="#8B6B4A" stroke-width="0.5"/>
+    <text x="15" y="31" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A">6</text>
+  </g>
+
+  <!-- Token 7: ★ YUNUS (The Answer) ★ -->
+  <g transform="translate(370, 150)">
+    <rect width="140" height="55" rx="8" fill="url(#woodGrain)" stroke="#D4A843" stroke-width="2"/>
+    <rect width="140" height="55" rx="8" fill="url(#woodLines)"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#4A3520" font-weight="bold">ذُو النُّون</text>
+    <text x="70" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A4530">Dhun-Nun ★</text>
+    <circle cx="15" cy="28" r="8" fill="none" stroke="#D4A843" stroke-width="1"/>
+    <text x="15" y="31" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#D4A843">7</text>
+  </g>
+
+  <!-- Token 8: Guard -->
+  <g transform="translate(530, 150)">
+    <rect width="140" height="55" rx="8" fill="url(#woodGrain)" stroke="#8B6B4A" stroke-width="1.5"/>
+    <rect width="140" height="55" rx="8" fill="url(#woodLines)"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#4A3520" font-weight="bold">حَارِس</text>
+    <text x="70" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A4530">Guard</text>
+    <circle cx="15" cy="28" r="8" fill="none" stroke="#8B6B4A" stroke-width="0.5"/>
+    <text x="15" y="31" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A">8</text>
+  </g>
+
+  <!-- Row 3 -->
+  <!-- Token 9: Weaver -->
+  <g transform="translate(50, 230)">
+    <rect width="140" height="55" rx="8" fill="url(#woodGrain)" stroke="#8B6B4A" stroke-width="1.5"/>
+    <rect width="140" height="55" rx="8" fill="url(#woodLines)"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#4A3520" font-weight="bold">نَسَّاج</text>
+    <text x="70" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A4530">Weaver</text>
+    <circle cx="15" cy="28" r="8" fill="none" stroke="#8B6B4A" stroke-width="0.5"/>
+    <text x="15" y="31" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A">9</text>
+  </g>
+
+  <!-- Token 10: Potter -->
+  <g transform="translate(210, 230)">
+    <rect width="140" height="55" rx="8" fill="url(#woodGrain)" stroke="#8B6B4A" stroke-width="1.5"/>
+    <rect width="140" height="55" rx="8" fill="url(#woodLines)"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#4A3520" font-weight="bold">فَخَّار</text>
+    <text x="70" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A4530">Potter</text>
+    <circle cx="15" cy="28" r="8" fill="none" stroke="#8B6B4A" stroke-width="0.5"/>
+    <text x="15" y="31" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A">10</text>
+  </g>
+
+  <!-- Token 11: Scribe -->
+  <g transform="translate(370, 230)">
+    <rect width="140" height="55" rx="8" fill="url(#woodGrain)" stroke="#8B6B4A" stroke-width="1.5"/>
+    <rect width="140" height="55" rx="8" fill="url(#woodLines)"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#4A3520" font-weight="bold">كَاتِب</text>
+    <text x="70" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A4530">Scribe</text>
+    <circle cx="15" cy="28" r="8" fill="none" stroke="#8B6B4A" stroke-width="0.5"/>
+    <text x="15" y="31" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A">11</text>
+  </g>
+
+  <!-- Token 12: Healer -->
+  <g transform="translate(530, 230)">
+    <rect width="140" height="55" rx="8" fill="url(#woodGrain)" stroke="#8B6B4A" stroke-width="1.5"/>
+    <rect width="140" height="55" rx="8" fill="url(#woodLines)"/>
+    <text x="70" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#4A3520" font-weight="bold">طَبِيب</text>
+    <text x="70" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#5A4530">Healer</text>
+    <circle cx="15" cy="28" r="8" fill="none" stroke="#8B6B4A" stroke-width="0.5"/>
+    <text x="15" y="31" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A">12</text>
+  </g>
+
+  <!-- Logic Clues Section -->
+  <g transform="translate(50, 320)">
+    <rect width="700" height="160" rx="5" fill="#0C2D48" opacity="0.05" stroke="#0C2D48" stroke-width="0.5" opacity="0.3"/>
+    <text x="350" y="20" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#0C2D48" font-weight="bold">LOGIC CLUES</text>
+
+    <text font-family="Georgia, serif" font-size="9" fill="#0C2D48">
+      <tspan x="20" dy="40" fill="#D4A843" font-weight="bold">Clue 1:</tspan><tspan dx="5">"The one chosen by the lots is neither a craftsman nor a sailor."</tspan>
+      <tspan x="20" dy="18" fill="#D4A843" font-weight="bold">Clue 2:</tspan><tspan dx="5">"His name is known by the sea creatures who glorify Allah."</tspan>
+      <tspan x="20" dy="18" fill="#D4A843" font-weight="bold">Clue 3:</tspan><tspan dx="5">"Turn his token over — his title speaks of a great fish."</tspan>
+      <tspan x="20" dy="18" fill="#D4A843" font-weight="bold">Clue 4:</tspan><tspan dx="5">"He boarded the ship not to trade, but to flee."</tspan>
+      <tspan x="20" dy="18" fill="#D4A843" font-weight="bold">Clue 5:</tspan><tspan dx="5">"Among these twelve, only one carries a burden of prophecy."</tspan>
+      <tspan x="20" dy="18" fill="#D4A843" font-weight="bold">Clue 6:</tspan><tspan dx="5">"Dhun-Nun means 'Companion of the Whale' — look for this name."</tspan>
+    </text>
+  </g>
+
+  <!-- Answer note -->
+  <text x="400" y="490" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#0C2D48" opacity="0.4">Answer: Token 7 — ذُو النُّون (Dhun-Nun) — "Companion of the Whale" — Code contribution: 8-3-1</text>
+</svg>

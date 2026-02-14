@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 650" width="600" height="650">
+  <defs>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A843"/>
+      <stop offset="50%" stop-color="#F0D68A"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Title -->
+  <text x="300" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#0C2D48" font-weight="bold">THE VERSE OF MERCY — Crossword Grid</text>
+  <text x="300" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#0C2D48" opacity="0.7">Chapter 4, Puzzle B — 8x8 grid. Star squares spell the hidden message.</text>
+
+  <!-- === 8x8 CROSSWORD GRID === -->
+  <g transform="translate(108, 60)">
+    <!-- Cell size: 45x45 -->
+    <!-- Grid lines -->
+    <g stroke="#0C2D48" stroke-width="0.5" opacity="0.3">
+      <!-- Vertical lines -->
+      <line x1="0" y1="0" x2="0" y2="360"/>
+      <line x1="45" y1="0" x2="45" y2="360"/>
+      <line x1="90" y1="0" x2="90" y2="360"/>
+      <line x1="135" y1="0" x2="135" y2="360"/>
+      <line x1="180" y1="0" x2="180" y2="360"/>
+      <line x1="225" y1="0" x2="225" y2="360"/>
+      <line x1="270" y1="0" x2="270" y2="360"/>
+      <line x1="315" y1="0" x2="315" y2="360"/>
+      <line x1="360" y1="0" x2="360" y2="360"/>
+      <!-- Horizontal lines -->
+      <line x1="0" y1="0" x2="360" y2="0"/>
+      <line x1="0" y1="45" x2="360" y2="45"/>
+      <line x1="0" y1="90" x2="360" y2="90"/>
+      <line x1="0" y1="135" x2="360" y2="135"/>
+      <line x1="0" y1="180" x2="360" y2="180"/>
+      <line x1="0" y1="225" x2="360" y2="225"/>
+      <line x1="0" y1="270" x2="360" y2="270"/>
+      <line x1="0" y1="315" x2="360" y2="315"/>
+      <line x1="0" y1="360" x2="360" y2="360"/>
+    </g>
+
+    <!-- Blocked/dark cells (not used) -->
+    <g fill="#1E293B" opacity="0.15">
+      <rect x="0" y="0" width="45" height="45"/>
+      <rect x="315" y="0" width="45" height="45"/>
+      <rect x="0" y="45" width="45" height="45"/>
+      <rect x="0" y="315" width="45" height="45"/>
+      <rect x="315" y="315" width="45" height="45"/>
+      <rect x="315" y="270" width="45" height="45"/>
+      <rect x="0" y="270" width="45" height="45"/>
+      <rect x="45" y="315" width="45" height="45"/>
+      <rect x="270" y="315" width="45" height="45"/>
+    </g>
+
+    <!-- ★ STAR SQUARES (highlighted - these spell "ALLAH SAVED HIM") ★ -->
+    <g>
+      <!-- A -->
+      <rect x="45" y="0" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="67,5 70,12 78,12 72,17 74,25 67,20 60,25 62,17 56,12 64,12" fill="#D4A843" opacity="0.3"/>
+      <!-- L -->
+      <rect x="90" y="90" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="112,95 115,102 123,102 117,107 119,115 112,110 105,115 107,107 101,102 109,102" fill="#D4A843" opacity="0.3"/>
+      <!-- L -->
+      <rect x="135" y="90" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="157,95 160,102 168,102 162,107 164,115 157,110 150,115 152,107 146,102 154,102" fill="#D4A843" opacity="0.3"/>
+      <!-- A -->
+      <rect x="180" y="90" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="202,95 205,102 213,102 207,107 209,115 202,110 195,115 197,107 191,102 199,102" fill="#D4A843" opacity="0.3"/>
+      <!-- H -->
+      <rect x="225" y="90" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="247,95 250,102 258,102 252,107 254,115 247,110 240,115 242,107 236,102 244,102" fill="#D4A843" opacity="0.3"/>
+      <!-- S -->
+      <rect x="135" y="180" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="157,185 160,192 168,192 162,197 164,205 157,200 150,205 152,197 146,192 154,192" fill="#D4A843" opacity="0.3"/>
+      <!-- A -->
+      <rect x="180" y="180" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="202,185 205,192 213,192 207,197 209,205 202,200 195,205 197,197 191,192 199,192" fill="#D4A843" opacity="0.3"/>
+      <!-- V -->
+      <rect x="225" y="180" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="247,185 250,192 258,192 252,197 254,205 247,200 240,205 242,197 236,192 244,192" fill="#D4A843" opacity="0.3"/>
+      <!-- E -->
+      <rect x="225" y="225" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="247,230 250,237 258,237 252,242 254,250 247,245 240,250 242,242 236,237 244,237" fill="#D4A843" opacity="0.3"/>
+      <!-- D -->
+      <rect x="270" y="225" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="292,230 295,237 303,237 297,242 299,250 292,245 285,250 287,242 281,237 289,237" fill="#D4A843" opacity="0.3"/>
+      <!-- H -->
+      <rect x="90" y="225" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="112,230 115,237 123,237 117,242 119,250 112,245 105,250 107,242 101,237 109,237" fill="#D4A843" opacity="0.3"/>
+      <!-- I -->
+      <rect x="135" y="225" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="157,230 160,237 168,237 162,242 164,250 157,245 150,250 152,242 146,237 154,237" fill="#D4A843" opacity="0.3"/>
+      <!-- M -->
+      <rect x="180" y="225" width="45" height="45" fill="#D4A843" opacity="0.15"/>
+      <polygon points="202,230 205,237 213,237 207,242 209,250 202,245 195,250 197,242 191,237 199,237" fill="#D4A843" opacity="0.3"/>
+    </g>
+
+    <!-- CROSSWORD ANSWERS (filled in for design reference) -->
+    <g font-family="Georgia, serif" font-size="20" fill="#0C2D48" text-anchor="middle">
+      <!-- ACROSS: NINEVEH (Row 2: cols 2-8) -->
+      <text x="67" y="77">N</text>
+      <text x="112" y="77">I</text>
+      <text x="157" y="77">N</text>
+      <text x="202" y="77">E</text>
+      <text x="247" y="77">V</text>
+      <text x="292" y="77">E</text>
+      <text x="337" y="77">H</text>
+
+      <!-- ACROSS: DHUNNUN (Row 4: cols 1-7) intersecting -->
+      <text x="22" y="167">D</text>
+      <text x="67" y="167">H</text>
+      <text x="112" y="167">U</text>
+      <text x="157" y="167">N</text>
+      <text x="202" y="167">N</text>
+      <text x="247" y="167">U</text>
+      <text x="292" y="167">N</text>
+
+      <!-- ACROSS: YAQTEEN (Row 6: cols 1-7) -->
+      <text x="22" y="257">Y</text>
+      <text x="67" y="257">A</text>
+      <text x="112" y="257">Q</text>
+      <text x="157" y="257">T</text>
+      <text x="202" y="257">E</text>
+      <text x="247" y="257">E</text>
+      <text x="292" y="257">N</text>
+
+      <!-- DOWN: THREE (Col 4: rows 1-5) -->
+      <text x="157" y="32">T</text>
+      <!-- N already at row 2 -->
+      <!-- already filled from across words -->
+
+      <!-- Clue numbers (small, in corners) -->
+    </g>
+
+    <!-- Clue numbers -->
+    <g font-family="Georgia, serif" font-size="8" fill="#D4A843">
+      <text x="48" y="55">1→</text>
+      <text x="3" y="145">2→</text>
+      <text x="3" y="235">3→</text>
+      <text x="138" y="10">↓1</text>
+    </g>
+  </g>
+
+  <!-- Clues section -->
+  <g transform="translate(50, 450)">
+    <rect width="500" height="130" rx="5" fill="#0C2D48" opacity="0.05" stroke="#0C2D48" stroke-width="0.5" opacity="0.3"/>
+    <text x="250" y="20" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#0C2D48" font-weight="bold">CLUES</text>
+
+    <text font-family="Georgia, serif" font-size="9" fill="#0C2D48">
+      <tspan x="20" dy="38" font-weight="bold" fill="#D4A843">ACROSS</tspan>
+      <tspan x="20" dy="16">1. The city of 100,000+ that Prophet Yunus was sent to (7 letters)</tspan>
+      <tspan x="20" dy="14">2. The title meaning "Companion of the Whale" (7 letters, no hyphen)</tspan>
+      <tspan x="20" dy="14">3. The gourd plant Allah grew as shade and nourishment (7 letters)</tspan>
+      <tspan x="280" dy="-44" font-weight="bold" fill="#D4A843">DOWN</tspan>
+      <tspan x="280" dy="16">1. The number of darknesses Yunus called from (5 letters)</tspan>
+    </text>
+  </g>
+
+  <!-- Star squares answer -->
+  <g transform="translate(50, 595)">
+    <text x="250" y="0" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#D4A843" font-weight="bold">★ Star Squares Spell: A-L-L-A-H  S-A-V-E-D  H-I-M ★</text>
+    <text x="250" y="15" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.5">300gsm C2S • Matte lamination • 8x8 grid • Chapter 4 Code: 2-5-6</text>
+  </g>
+</svg>

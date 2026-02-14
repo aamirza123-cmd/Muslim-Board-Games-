@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="correctLeaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D8B5E"/>
+      <stop offset="100%" stop-color="#1A6B3E"/>
+    </linearGradient>
+    <linearGradient id="wrongLeaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8B6B4A"/>
+      <stop offset="100%" stop-color="#6B5030"/>
+    </linearGradient>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A843"/>
+      <stop offset="50%" stop-color="#F0D68A"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Title -->
+  <text x="400" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#0C2D48" font-weight="bold">THE HEALING GARDEN — Botanical Leaf Cards</text>
+  <text x="400" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#0C2D48" opacity="0.7">Chapter 4, Puzzle A — Select correct Yaqteen (gourd) leaves. Reject distractors. Correct leaves form complete plant.</text>
+
+  <!-- === 12 LEAF-SHAPED CARDS (die-cut) === -->
+  <!-- 7 correct (yaqteen/gourd properties) + 5 distractors -->
+
+  <!-- Row 1: 4 cards -->
+  <!-- Leaf 1: CORRECT - Large broad leaf -->
+  <g transform="translate(50, 70)">
+    <path d="M75,0 Q120,20 130,70 Q125,120 90,150 Q75,155 60,150 Q25,120 20,70 Q30,20 75,0 Z" fill="url(#correctLeaf)" opacity="0.7" stroke="#1A6B3E" stroke-width="1"/>
+    <!-- Leaf veins -->
+    <line x1="75" y1="10" x2="75" y2="145" stroke="#E8D5B7" stroke-width="0.5" opacity="0.3"/>
+    <path d="M75,40 Q50,50 35,70" fill="none" stroke="#E8D5B7" stroke-width="0.3" opacity="0.3"/>
+    <path d="M75,40 Q100,50 115,70" fill="none" stroke="#E8D5B7" stroke-width="0.3" opacity="0.3"/>
+    <path d="M75,80 Q55,90 40,110" fill="none" stroke="#E8D5B7" stroke-width="0.3" opacity="0.3"/>
+    <path d="M75,80 Q95,90 110,110" fill="none" stroke="#E8D5B7" stroke-width="0.3" opacity="0.3"/>
+
+    <!-- Property text -->
+    <text x="75" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A6B3E" font-weight="bold">Broad Shade Leaf</text>
+    <text x="75" y="188" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.7">"Provides shade</text>
+    <text x="75" y="198" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.7">for healing"</text>
+    <circle cx="130" cy="5" r="8" fill="#1A7A6D" opacity="0.3"/>
+    <text x="130" y="8" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#1A7A6D">✓ 1</text>
+  </g>
+
+  <!-- Leaf 2: CORRECT - Cooling properties -->
+  <g transform="translate(220, 70)">
+    <path d="M75,0 Q115,25 120,65 Q115,110 85,140 Q75,145 65,140 Q35,110 30,65 Q35,25 75,0 Z" fill="url(#correctLeaf)" opacity="0.65" stroke="#1A6B3E" stroke-width="1"/>
+    <line x1="75" y1="10" x2="75" y2="135" stroke="#E8D5B7" stroke-width="0.5" opacity="0.3"/>
+    <path d="M75,35 Q55,45 40,60" fill="none" stroke="#E8D5B7" stroke-width="0.3" opacity="0.3"/>
+    <path d="M75,35 Q95,45 110,60" fill="none" stroke="#E8D5B7" stroke-width="0.3" opacity="0.3"/>
+
+    <text x="75" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A6B3E" font-weight="bold">Cooling Leaf</text>
+    <text x="75" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.7">"Soothes burned</text>
+    <text x="75" y="188" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.7">and tender skin"</text>
+    <circle cx="120" cy="5" r="8" fill="#1A7A6D" opacity="0.3"/>
+    <text x="120" y="8" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#1A7A6D">✓ 2</text>
+  </g>
+
+  <!-- Leaf 3: WRONG - Thorny leaf -->
+  <g transform="translate(390, 70)">
+    <path d="M75,0 Q110,15 125,50 Q130,65 120,80 L110,75 L115,95 Q110,120 85,140 Q75,145 65,140 Q40,120 35,95 L40,75 L30,80 Q20,65 25,50 Q40,15 75,0 Z" fill="url(#wrongLeaf)" opacity="0.5" stroke="#8B6B4A" stroke-width="1"/>
+    <line x1="75" y1="10" x2="75" y2="135" stroke="#C4956A" stroke-width="0.5" opacity="0.3"/>
+
+    <text x="75" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#8B6B4A" font-weight="bold">Thorny Leaf</text>
+    <text x="75" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A" opacity="0.7">"Has sharp thorns</text>
+    <text x="75" y="188" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A" opacity="0.7">— would harm"</text>
+    <circle cx="120" cy="5" r="8" fill="#E07A5F" opacity="0.3"/>
+    <text x="120" y="8" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#E07A5F">✗</text>
+  </g>
+
+  <!-- Leaf 4: CORRECT - Quick growing -->
+  <g transform="translate(560, 70)">
+    <path d="M75,5 Q115,30 118,70 Q115,115 85,145 Q75,150 65,145 Q35,115 32,70 Q35,30 75,5 Z" fill="url(#correctLeaf)" opacity="0.7" stroke="#1A6B3E" stroke-width="1"/>
+    <line x1="75" y1="15" x2="75" y2="140" stroke="#E8D5B7" stroke-width="0.5" opacity="0.3"/>
+    <path d="M75,50 Q55,60 42,75" fill="none" stroke="#E8D5B7" stroke-width="0.3" opacity="0.3"/>
+    <path d="M75,50 Q95,60 108,75" fill="none" stroke="#E8D5B7" stroke-width="0.3" opacity="0.3"/>
+    <!-- Growth arrow -->
+    <path d="M140,140 L140,80" fill="none" stroke="#1A6B3E" stroke-width="1" opacity="0.3"/>
+    <polygon points="135,85 140,75 145,85" fill="#1A6B3E" opacity="0.3"/>
+
+    <text x="75" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A6B3E" font-weight="bold">Quick-Growing</text>
+    <text x="75" y="183" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.7">"Grows fast to</text>
+    <text x="75" y="193" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.7">provide shelter"</text>
+    <circle cx="118" cy="10" r="8" fill="#1A7A6D" opacity="0.3"/>
+    <text x="118" y="13" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#1A7A6D">✓ 3</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- Leaf 5: CORRECT - Nutritious -->
+  <g transform="translate(50, 290)">
+    <path d="M75,5 Q118,28 125,68 Q120,112 88,142 Q75,148 62,142 Q30,112 25,68 Q32,28 75,5 Z" fill="url(#correctLeaf)" opacity="0.68" stroke="#1A6B3E" stroke-width="1"/>
+    <line x1="75" y1="12" x2="75" y2="138" stroke="#E8D5B7" stroke-width="0.5" opacity="0.3"/>
+    <!-- Small fruit symbol -->
+    <circle cx="60" cy="90" r="6" fill="#D4A843" opacity="0.2"/>
+    <circle cx="90" cy="85" r="5" fill="#D4A843" opacity="0.15"/>
+
+    <text x="75" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A6B3E" font-weight="bold">Nourishing Fruit</text>
+    <text x="75" y="181" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.7">"Bears edible</text>
+    <text x="75" y="191" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.7">nutritious gourd"</text>
+    <circle cx="125" cy="10" r="8" fill="#1A7A6D" opacity="0.3"/>
+    <text x="125" y="13" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#1A7A6D">✓ 4</text>
+  </g>
+
+  <!-- Leaf 6: WRONG - Poisonous -->
+  <g transform="translate(220, 290)">
+    <path d="M75,5 Q108,22 115,55 Q120,70 115,85 Q108,105 88,130 Q75,138 62,130 Q42,105 35,85 Q30,70 35,55 Q42,22 75,5 Z" fill="url(#wrongLeaf)" opacity="0.45" stroke="#8B6B4A" stroke-width="1"/>
+    <!-- Skull/warning pattern -->
+    <circle cx="75" cy="70" r="10" fill="none" stroke="#E07A5F" stroke-width="0.5" opacity="0.3"/>
+    <text x="75" y="74" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#E07A5F" opacity="0.3">!</text>
+
+    <text x="75" y="158" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#8B6B4A" font-weight="bold">Toxic Plant</text>
+    <text x="75" y="171" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A" opacity="0.7">"Produces harmful</text>
+    <text x="75" y="181" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#8B6B4A" opacity="0.7">berries — reject"</text>
+    <circle cx="115" cy="10" r="8" fill="#E07A5F" opacity="0.3"/>
+    <text x="115" y="13" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#E07A5F">✗</text>
+  </g>
+
+  <!-- Leaf 7: CORRECT - Insect repelling -->
+  <g transform="translate(390, 290)">
+    <path d="M75,5 Q116,25 122,65 Q118,108 88,138 Q75,145 62,138 Q32,108 28,65 Q34,25 75,5 Z" fill="url(#correctLeaf)" opacity="0.72" stroke="#1A6B3E" stroke-width="1"/>
+    <line x1="75" y1="12" x2="75" y2="133" stroke="#E8D5B7" stroke-width="0.5" opacity="0.3"/>
+
+    <text x="75" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A6B3E" font-weight="bold">Repels Insects</text>
+    <text x="75" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.7">"Keeps flies away</text>
+    <text x="75" y="188" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.7">from the sick"</text>
+    <circle cx="122" cy="10" r="8" fill="#1A7A6D" opacity="0.3"/>
+    <text x="122" y="13" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#1A7A6D">✓ 5</text>
+  </g>
+
+  <!-- Leaf 8: CORRECT - Soft texture -->
+  <g transform="translate(560, 290)">
+    <path d="M75,5 Q114,28 120,65 Q116,105 86,135 Q75,142 64,135 Q34,105 30,65 Q36,28 75,5 Z" fill="url(#correctLeaf)" opacity="0.66" stroke="#1A6B3E" stroke-width="1"/>
+    <line x1="75" y1="12" x2="75" y2="130" stroke="#E8D5B7" stroke-width="0.5" opacity="0.3"/>
+    <path d="M75,45 Q58,55 45,68" fill="none" stroke="#E8D5B7" stroke-width="0.3" opacity="0.3"/>
+    <path d="M75,45 Q92,55 105,68" fill="none" stroke="#E8D5B7" stroke-width="0.3" opacity="0.3"/>
+
+    <text x="75" y="160" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1A6B3E" font-weight="bold">Soft Texture</text>
+    <text x="75" y="173" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.7">"Gentle on raw</text>
+    <text x="75" y="183" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#0C2D48" opacity="0.7">exposed skin"</text>
+    <circle cx="120" cy="10" r="8" fill="#1A7A6D" opacity="0.3"/>
+    <text x="120" y="13" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#1A7A6D">✓ 6</text>
+  </g>
+
+  <!-- Assembly result -->
+  <g transform="translate(200, 510)">
+    <rect width="400" height="70" rx="5" fill="#0C2D48" opacity="0.05" stroke="#1A6B3E" stroke-width="0.5"/>
+    <text x="200" y="20" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#1A6B3E" font-weight="bold">ASSEMBLY RESULT</text>
+    <text x="200" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#0C2D48" opacity="0.7">Correct leaves (✓) assemble into a complete Yaqteen (gourd) plant shape</text>
+    <text x="200" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#0C2D48" opacity="0.7">as described in Quran 37:146: "And We caused to grow over him a gourd tree"</text>
+    <text x="200" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#D4A843" opacity="0.6">Die-cut leaf shapes • 300gsm C2S • Chapter 4 Code: 2-5-6</text>
+  </g>
+</svg>

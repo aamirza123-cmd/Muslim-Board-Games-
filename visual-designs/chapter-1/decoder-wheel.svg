@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A843"/>
+      <stop offset="50%" stop-color="#F0D68A"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+    <radialGradient id="outerWheelGrad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="70%" stop-color="#E8D5B7"/>
+      <stop offset="100%" stop-color="#D4C4A0"/>
+    </radialGradient>
+    <radialGradient id="innerWheelGrad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="70%" stop-color="#0C2D48"/>
+      <stop offset="100%" stop-color="#0A2240"/>
+    </radialGradient>
+    <pattern id="geometricPattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M10,0 L20,10 L10,20 L0,10 Z" fill="none" stroke="#D4A843" stroke-width="0.3" opacity="0.2"/>
+    </pattern>
+  </defs>
+
+  <!-- === OUTER WHEEL (Bottom Layer) === -->
+  <!-- Outer ring -->
+  <circle cx="250" cy="250" r="230" fill="url(#outerWheelGrad)" stroke="url(#goldFoil)" stroke-width="3"/>
+  <circle cx="250" cy="250" r="225" fill="none" stroke="url(#goldFoil)" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- Geometric pattern fill -->
+  <circle cx="250" cy="250" r="220" fill="url(#geometricPattern)"/>
+
+  <!-- Outer decorative border -->
+  <circle cx="250" cy="250" r="215" fill="none" stroke="#E07A5F" stroke-width="1" opacity="0.3"/>
+
+  <!-- Title on outer ring -->
+  <text x="250" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#0C2D48" font-weight="bold" letter-spacing="3">IDOL MARKET CIPHER</text>
+  <text x="250" y="65" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#0C2D48" opacity="0.7">Chapter 1 — Puzzle A</text>
+
+  <!-- OUTER RING: 26 cipher symbols arranged in a circle -->
+  <!-- These represent the encoded symbols found on market stall signs -->
+  <g font-family="Georgia, serif" font-size="14" fill="#0C2D48" text-anchor="middle">
+    <!-- Position 26 symbols around the outer ring at radius ~190 -->
+    <text x="250" y="78">☽</text>    <!-- A - Crescent -->
+    <text x="294" y="81">★</text>    <!-- B - Star -->
+    <text x="335" y="93">◆</text>    <!-- C - Diamond -->
+    <text x="370" y="112">▲</text>   <!-- D - Triangle -->
+    <text x="398" y="139">◐</text>   <!-- E - Half circle -->
+    <text x="417" y="172">⬡</text>   <!-- F - Hexagon -->
+    <text x="425" y="208">✦</text>   <!-- G - 4-pointed star -->
+    <text x="425" y="246">⊕</text>   <!-- H - Circle cross -->
+    <text x="417" y="283">◎</text>   <!-- I - Target -->
+    <text x="398" y="316">⊗</text>   <!-- J - Circle X -->
+    <text x="370" y="344">⬟</text>   <!-- K - Pentagon -->
+    <text x="335" y="365">⧫</text>   <!-- L - Filled diamond -->
+    <text x="294" y="377">△</text>   <!-- M - Open triangle -->
+    <text x="250" y="382">☆</text>   <!-- N - Open star -->
+    <text x="206" y="377">◇</text>   <!-- O - Open diamond -->
+    <text x="165" y="365">□</text>   <!-- P - Square -->
+    <text x="130" y="344">○</text>   <!-- Q - Circle -->
+    <text x="102" y="316">⊞</text>   <!-- R - Boxed plus -->
+    <text x="83" y="283">⊠</text>   <!-- S - Boxed X -->
+    <text x="75" y="246">⬢</text>   <!-- T - Filled hex -->
+    <text x="75" y="208">⊛</text>   <!-- U - Circled asterisk -->
+    <text x="83" y="172">⊙</text>   <!-- V - Circled dot -->
+    <text x="102" y="139">◈</text>   <!-- W - Diamond in diamond -->
+    <text x="130" y="112">▣</text>   <!-- X - Squared square -->
+    <text x="165" y="93">⊡</text>   <!-- Y - Dotted square -->
+    <text x="206" y="81">▽</text>   <!-- Z - Inverted triangle -->
+  </g>
+
+  <!-- Divider marks between symbols on outer wheel -->
+  <g stroke="#B8922F" stroke-width="0.3" opacity="0.4">
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(6.92, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(20.77, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(34.62, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(48.46, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(62.31, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(76.15, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(90, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(103.85, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(117.69, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(131.54, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(145.38, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(159.23, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(173.08, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(186.92, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(200.77, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(214.62, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(228.46, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(242.31, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(256.15, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(270, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(283.85, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(297.69, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(311.54, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(325.38, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(339.23, 250, 250)"/>
+    <line x1="250" y1="70" x2="250" y2="85" transform="rotate(353.08, 250, 250)"/>
+  </g>
+
+  <!-- === INNER WHEEL (Top Layer - Rotatable) === -->
+  <circle cx="250" cy="250" r="145" fill="url(#innerWheelGrad)" stroke="url(#goldFoil)" stroke-width="2"/>
+  <circle cx="250" cy="250" r="140" fill="none" stroke="url(#goldFoil)" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- Inner ring Islamic geometric pattern -->
+  <g opacity="0.15">
+    <!-- 8-pointed star pattern -->
+    <polygon points="250,115 265,140 295,140 270,160 280,190 250,170 220,190 230,160 205,140 235,140" fill="none" stroke="#D4A843" stroke-width="0.5"/>
+    <polygon points="250,310 265,335 295,335 270,355 280,385 250,365 220,385 230,355 205,335 235,335" fill="none" stroke="#D4A843" stroke-width="0.5" transform="rotate(180, 250, 250)"/>
+  </g>
+
+  <!-- Inner wheel: 26 Latin letters -->
+  <g font-family="Georgia, serif" font-size="13" fill="#E8D5B7" text-anchor="middle" font-weight="bold">
+    <text x="250" y="120">A</text>
+    <text x="283" y="123">B</text>
+    <text x="313" y="133">C</text>
+    <text x="338" y="149">D</text>
+    <text x="357" y="170">E</text>
+    <text x="369" y="196">F</text>
+    <text x="374" y="224">G</text>
+    <text x="372" y="253">H</text>
+    <text x="363" y="280">I</text>
+    <text x="348" y="305">J</text>
+    <text x="328" y="325">K</text>
+    <text x="303" y="340">L</text>
+    <text x="275" y="348">M</text>
+    <text x="247" y="350">N</text>
+    <text x="220" y="345">O</text>
+    <text x="195" y="335">P</text>
+    <text x="173" y="320">Q</text>
+    <text x="155" y="300">R</text>
+    <text x="142" y="275">S</text>
+    <text x="135" y="248">T</text>
+    <text x="134" y="220">U</text>
+    <text x="140" y="193">V</text>
+    <text x="152" y="168">W</text>
+    <text x="170" y="148">X</text>
+    <text x="192" y="133">Y</text>
+    <text x="218" y="124">Z</text>
+  </g>
+
+  <!-- Alignment markers: Crescent and Star -->
+  <!-- Crescent marker on outer wheel -->
+  <g transform="translate(250, 35)">
+    <circle cx="0" cy="0" r="8" fill="#D4A843"/>
+    <circle cx="3" cy="-2" r="6" fill="#E8D5B7"/>
+    <text x="0" y="20" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#0C2D48">ALIGN ☽ TO ★</text>
+  </g>
+
+  <!-- Star marker on inner wheel -->
+  <g transform="translate(250, 100)">
+    <polygon points="0,-8 2,-3 7,-3 3,1 5,6 0,3 -5,6 -3,1 -7,-3 -2,-3" fill="#D4A843"/>
+  </g>
+
+  <!-- Center rivet/pivot -->
+  <circle cx="250" cy="250" r="15" fill="#B8922F" stroke="#D4A843" stroke-width="2"/>
+  <circle cx="250" cy="250" r="8" fill="#D4A843"/>
+  <circle cx="250" cy="250" r="3" fill="#F0D68A"/>
+
+  <!-- Instructions text -->
+  <text x="250" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#F0D68A" opacity="0.8">ROTATE</text>
+  <text x="250" y="248" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#F0D68A" opacity="0.8">INNER</text>
+  <text x="250" y="256" text-anchor="middle" font-family="Georgia, serif" font-size="6" fill="#F0D68A" opacity="0.8">WHEEL</text>
+
+  <!-- Manufacturing note (crop marks) -->
+  <line x1="5" y1="0" x2="5" y2="15" stroke="#999" stroke-width="0.25"/>
+  <line x1="0" y1="5" x2="15" y2="5" stroke="#999" stroke-width="0.25"/>
+  <line x1="495" y1="0" x2="495" y2="15" stroke="#999" stroke-width="0.25"/>
+  <line x1="485" y1="5" x2="500" y2="5" stroke="#999" stroke-width="0.25"/>
+  <line x1="5" y1="500" x2="5" y2="485" stroke="#999" stroke-width="0.25"/>
+  <line x1="0" y1="495" x2="15" y2="495" stroke="#999" stroke-width="0.25"/>
+  <line x1="495" y1="500" x2="495" y2="485" stroke="#999" stroke-width="0.25"/>
+  <line x1="485" y1="495" x2="500" y2="495" stroke="#999" stroke-width="0.25"/>
+</svg>
